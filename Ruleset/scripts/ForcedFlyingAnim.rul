@@ -15,6 +15,12 @@ armors:
   - type: STR_YANMEE_PUPA_ARMOR
     tags:
       ForcedFlyAnim: 1
+  - type: STR_YANMEE_CAPTAIN_ARMOR
+    tags:
+      ForcedFlyAnim: 1
+  - type: STR_HURAGOK_ARMOR
+    tags:
+      ForcedFlyAnim: 1
 
 extended:
   tags:
