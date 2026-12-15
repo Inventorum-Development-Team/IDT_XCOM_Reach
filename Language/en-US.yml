@@ -20,11 +20,17 @@ en-US:
   STR_ARMY_TROOPER_REPORT: "Report: Army"
   STR_ARMY_TROOPER_REPORT_UFOPEDIA: "The Army Infantry is specialized in serving as garrison for UNSC worlds. Their skills are focused on {ALT}defensive and static combat{ALT}. Their weapons are more {ALT}precise{ALT}, although they tend to be limited in ammunition. But this is no impediment, as they are generally stationed at bases and outposts. Strong and lethal."
   STR_SANGHEILI_REPORT: "Report: Elites"
-  STR_SANGHEILI_REPORT_UFOPEDIA: "Sangheili, in their native tongue. The vanguard and core of the enemy's armed forces. They are excellent leaders and formidable warriors. They are equipped with energy shields and powerful weapons. Their color hierarchy is: {NEWLINE}>Blue, {ALT}Minors{ALT}. {NEWLINE}>Red, {ALT}Majors.{ALT} {NEWLINE}>White, {ALT}Ultra.{ALT} {NEWLINE}>Yellow, {ALT}Zealot.{ALT} {NEWLINE}>Brown, {ALT}Stealth.{ALT} {NEWLINE}>Purple,{ALT}Special Operations.{ALT}"
+  STR_SANGHEILI_REPORT_UFOPEDIA: "Sangheili, in their native tongue. The vanguard and core of the enemy's armed forces. They are excellent leaders and formidable warriors. They are equipped with energy shields and powerful weapons. Their color hierarchy is: {NEWLINE}>Blue, {ALT}Minors{ALT}. {NEWLINE}>Red, {ALT}Majors.{ALT} {NEWLINE}>White, {ALT}Ultras.{ALT} {NEWLINE}>Yellow, {ALT}Zealots.{ALT} {NEWLINE}>Brown, {ALT}Stealth.{ALT} {NEWLINE}>Purple,{ALT}Special Operations.{ALT}"
   STR_KIGYAR_REPORT: "Report: Jackals"
-  STR_KIGYAR_REPORT_UFOPEDIA: "Called Kig-Yar by the Elites, they are specialized light infantry that generally serve as support for other Covenant troops. We believe they are mercenaries and do not profess the enemy's religion. Their color hierarchy is: {NEWLINE}>Blue, {ALT}Minors{ALT}. {NEWLINE}>Orange, {ALT}Majors.{ALT} {NEWLINE}>Silver, {ALT}Sniper.{ALT}"
+  STR_KIGYAR_REPORT_UFOPEDIA: "Called Kig-Yar by the Elites, they are specialized light infantry that generally serve as support for other Covenant troops. We believe they are mercenaries and do not profess the enemy's religion. Their color hierarchy is: {NEWLINE}>Blue, {ALT}Minors{ALT}. {NEWLINE}>Orange, {ALT}Majors.{ALT} {NEWLINE}>Silver, {ALT}Snipers.{ALT}"
   STR_UNGGOY_REPORT: "Report: Grunts"
-  STR_UNGGOY_REPORT_UFOPEDIA: "They're called 'Unggoy', though we call them Grunts because they are the cannon fodder and basic infantry of the enemy. They are cowardly and inefficient, although it is compensated by their numbers. Their color hierarchy is: {NEWLINE}>Orange, {ALT}Minors{ALT}. {NEWLINE}>Red, {ALT}Majors.{ALT} {NEWLINE}>Green, {ALT}Heavy.{ALT} {NEWLINE}>White, {ALT}Ultra.{ALT}"
+  STR_UNGGOY_REPORT_UFOPEDIA: "They're called 'Unggoy', though we call them Grunts because they are the cannon fodder and basic infantry of the enemy. They are cowardly and inefficient, although it is compensated by their numbers. Their color hierarchy is: {NEWLINE}>Orange, {ALT}Minors{ALT}. {NEWLINE}>Red, {ALT}Majors.{ALT} {NEWLINE}>Green, {ALT}Heavies.{ALT} {NEWLINE}>White, {ALT}Ultras.{ALT}"
+  STR_MGALEKGOLO_REPORT: "Report: Hunters"
+  STR_MGALEKGOLO_REPORT_UFOPEDIA: "We've heard they are called 'Mgalekgolo'. Truly an unusual name for an unusual race. Each individual is a walking colony of worms, all sticking together to create a gestalt organism. They usually wear extremely resistant armors, impervious to most forms of fromtal damage. {NEWLINE} {ALT}.>They only have a single rank in their units.{ALT}.
+  STR_YANMEE_REPORT: "Report: Drones"
+  STR_YANMEE_REPORT_UFOPEDIA: "Our intel analysts have great difficulties to decypher this insectoid species, but we know it's called 'Yanme'e' in their original language. Nicknamed 'buggers' by our infantrymen, they are fast, nimble, and very numerous. They seem to have a strong afinity towards technology. Their color hierarchy is: {NEWLINE}>Light Green, {ALT}Pupas{ALT} {NEWLINE}>Light Blue, {ALT}Minors{ALT} {NEWLINE}>Blue, {ALT}Majors{ALT} {NEWLINE}>Gray, {ALT}Ultras{ALT} {NEWLINE}>Purple, {ALT}Captains{ALT} {NEWLINE}>Golden, {ALT}Hiveguards{ALT}
+  STR_HURAGOK_REPORT: "Report: Engineers"
+  STR_HURAGOK_REPORT_UFOPEDIA: "A mysterious bio-engineered race, created by ancient aliens. They are mostly peaceful and inoffensive, preferring to avoid direct combat. However, they increase the Shield resistance of other Covenant units nearby. {NEWLINE} {ALT}.>They only have a single rank in their units.{ALT}.
 #####################
   STR_TACTICAL_REPORTS: "TACTICAL REPORTS"
   STR_ODST_DROPPOD_TACTIC_REPORT: "Tactics: SOEIV Drop Pods"
@@ -79,7 +85,7 @@ en-US:
   STR_ARCHER_MISSILE_UC: "ARCHER SHIP-TO-SHIP MISSILE"
   STR_ARCHER_MISSILE_LAUNCHER: "Archer Ship-to-Ship Missile"
   STR_ARCHER_MISSILE_STRING: "ARCHER SHIP-TO-SHIP MISSILE"
-  STR_ARCHER_MISSILE_UC_UFOPEDIA: Standard missile mounted on silos and turrets, employed by the UNSC since the time of the Insurrection. Typically effective against unarmored targets, large numbers of Archers are needed to damage the shields of Covenant capital ships.
+  STR_ARCHER_MISSILE_UC_UFOPEDIA: "Standard missile mounted on silos and turrets, employed by the UNSC since the time of the Insurrection. Typically effective against unarmored targets, large numbers of Archers are needed to damage the shields of Covenant capital ships."
   STR_MEDUSA_MISSILE_UC: "ST/MEDUSA MISSILE"
   STR_MEDUSA_MISSILE_LAUNCHER: "ST/Medusa Missile"
   STR_MEDUSA_MISSILE_STRING: "ST/MEDUSA MISSILE"
@@ -171,7 +177,7 @@ en-US:
   STR_ARMY_ASSAULT: "Army Ranger"
   STR_ARMY_SUPPORT: "Army Support"
   STR_ARMY_MEDIC: "Army Medic"
-  STR_ARMY_OFFICER: Army Officer
+  STR_ARMY_OFFICER: "Army Officer"
   STR_MARINE_RIFLEMAN: "Marine Rifleman"
   STR_MARINE_ASSAULT: "Marine Raider"
   STR_MARINE_SUPPORT: "Marine Gunner"
@@ -386,6 +392,9 @@ en-US:
   STR_COVENANT_TECH: "COVENANT TECH"
   STR_SANGHEILI_LANCE: "Elite Lance"
   STR_STANDARD_LANCE: "Standard Lance"
+  STR_SCOUT_LANCE: "Scout Lance"
+  STR_YANMEE_SWARM: "Drone Lance"
+  STR_YANMEE_HIVE: "Drone Hive"
   STR_FLEETMASTER_CREW: "Fleetmaster Crew"
   STR_SHIPMASTER_CREW: "Shipmaster Crew"
   STR_SANGHEILI: "Elite"
@@ -437,6 +446,29 @@ en-US:
   STR_UNGGOY_ULTRA: "Grunt Ultra"
   STR_UNGGOY_ULTRA_ARMOR: "Grunt Combat Harness"
   STR_UNGGOY_ULTRA_CORPSE: "Grunt Ultra Corpse"
+  STR_MGALEKGOLO: "Hunter"
+  STR_MGALEKGOLO_ARMOR: "Hunter Nanolaminate Armor Plates"
+  STR_MGALEKGOLO_CORPSE: "Hunter Corpse"
+  STR_YANMEE: "Drone"
+  STR_YANMEE_PUPA: "Drone Pupa"
+  STR_YANMEE_PUPA_ARMOR: "Drone Inmature Carapace"
+  STR_YANMEE_PUPA_CORPSE:
+  STR_YANMEE_MINOR:
+  STR_YANMEE_MINOR_ARMOR:
+  STR_YANMEE_MINOR_CORPSE:
+  STR_YANMEE_MAJOR:
+  STR_YANMEE_MAJOR_ARMOR:
+  STR_YANMEE_MAJOR_CORPSE:
+  STR_YANMEE_ULTRA: 
+  STR_YANMEE_ULTRA_ARMOR:
+  STR_YANMEE_ULTRA_CORPSE:
+  STR_YANMEE_CAPTAIN:
+  STR_YANMEE_CAPTAIN_ARMOR:
+  STR_YANMEE_CAPTAIN_CORPSE:
+  STR_YANMEE_HIVEGUARD:
+  STR_YANMEE_HIVEGUARD_ARMOR:
+  STR_YANMEE_HIVEGUARD_CORPSE: "Drone Hiveguard Corpse"
+  
   STR_GHOST_ARMOR: "Nanolaminate hull plating"
   STR_SANGHEILI_GHOST_ARMOR: "Nanolaminate hull & Energy shielding"
   STR_GHOST_CORPSE: "Type-32 'Ghost' Wreck"
