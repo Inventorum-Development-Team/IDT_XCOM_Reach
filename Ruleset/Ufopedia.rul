@@ -44,6 +44,12 @@ ufopaedia:
     image_id: GRUNT_MINOR_REPORT_IMAGE
     text: STR_UNGGOY_REPORT_UFOPEDIA
     text_width: 150
+  - id: STR_JIRALHANAE_REPORT
+    type_id: 7
+    section: STR_UNIT_REPORTS
+    image_id: GRUNT_JIRALHANAE_REPORT_IMAGE
+    text: STR_JIRALHANAE_REPORT_UFOPEDIA
+    text_width: 150
 
 ###################
 #### TACTICS #####
@@ -491,6 +497,20 @@ ufopaedia:
   - id: STR_PLASMA_RIFLE_BRUTE_CELL
     type_id: 4
     section: STR_NOT_AVAILABLE
+  - id: STR_SPIKER
+    type_id: 4
+    section: STR_ALIEN_ARTIFACTS
+    text: STR_SPIKER_UFOPEDIA
+  - id: STR_SPIKER_MAG
+    type_id: 4
+    section: STR_NOT_AVAILABLE
+  - id: STR_BEAM_RIFLE
+    type_id: 4
+    section: STR_ALIEN_ARTIFACTS
+    text: STR_BEAM_RIFLE_UFOPEDIA
+  - id: STR_BEAM_RIFLE_BATTERY
+    type_id: 4
+    section: STR_NOT_AVAILABLE
   - id: STR_PLASMA_CARBINE
     type_id: 4
     section: STR_ALIEN_ARTIFACTS
@@ -526,6 +546,13 @@ ufopaedia:
   - id: STR_PLASMA_PISTOL_CELL
     type_id: 4
     section: STR_NOT_AVAILABLE
+  - id: STR_MAULER
+    type_id: 4
+    section: STR_ALIEN_ARTIFACTS
+    text: STR_MAULER_UFOPEDIA
+  - id: STR_MAULER_MAG
+    type_id: 4
+    section: STR_NOT_AVAILABLE
   - id: STR_FUEL_ROD_GUN
     type_id: 4
     section: STR_ALIEN_ARTIFACTS
@@ -533,15 +560,51 @@ ufopaedia:
   - id: STR_FUEL_ROD_GUN_RACK
     type_id: 4
     section: STR_NOT_AVAILABLE
+  - id: STR_BRUTE_SHOT
+    type_id: 4
+    section: STR_ALIEN_ARTIFACTS
+    text: STR_BRUTE_SHOT_UFOPEDIA
+  - id: STR_BRUTE_SHOT_GRENADE_RACK
+    type_id: 4
+    section: STR_NOT_AVAILABLE
+  - id: STR_SKEWER
+    type_id: 4
+    section: STR_ALIEN_ARTIFACTS
+    text: STR_SKEWER_UFOPEDIA
+  - id: STR_SKEWER_SPIKE
+    type_id: 4
+    section: STR_NOT_AVAILABLE
+  - id: STR_CONCUSSION_RIFLE
+    type_id: 4
+    section: STR_ALIEN_ARTIFACTS
+    text: STR_CONCUSSION_RIFLE_UFOPEDIA
+  - id: STR_CONCUSSION_RIFLE_BATTERY
+    type_id: 4
+    section: STR_NOT_AVAILABLE
   - id: STR_PLASMA_GRENADE
     type_id: 4
     section: STR_ALIEN_ARTIFACTS
     text: STR_PLASMA_GRENADE_UFOPEDIA
+  - id: STR_SPIKE_GRENADE
+    type_id: 4
+    section: STR_ALIEN_ARTIFACTS
+    text: STR_SPIKE_GRENADE_UFOPEDIA
+  - id: STR_INCENDIARY_GRENADE
+    type_id: 4
+    section: STR_ALIEN_ARTIFACTS
+    text: STR_INCENDIARY_GRENADE_UFOPEDIA
   - id: STR_ENERGY_SWORD
     type_id: 4
     section: STR_ALIEN_ARTIFACTS
     text: STR_ENERGY_SWORD_UFOPEDIA
   - id: STR_ENERGY_SWORD_BATTERY
+    type_id: 4
+    section: STR_NOT_AVAILABLE
+  - id: STR_GRAVITY_HAMMER
+    type_id: 4
+    section: STR_ALIEN_ARTIFACTS
+    text: STR_GRAVITY_HAMMER_UFOPEDIA
+  - id: STR_GRAVITY_HAMMER_BATTERY
     type_id: 4
     section: STR_NOT_AVAILABLE
   - id: STR_MINOR_SHIELD_GAUNTLET
@@ -552,66 +615,7 @@ ufopaedia:
     type_id: 4
     section: STR_ALIEN_ARTIFACTS
     text: STR_JACKAL_SHIELD_GAUNTLET_UFOPEDIA
-###############################
-##### JIRALHANAE WEAPONS #####
-##############################
-  - id: STR_SPIKER
-    type_id: 4
-    section: STR_ALIEN_ARTIFACTS
-    text: STR_SPIKER_UFOPEDIA
-  - id: STR_SPIKER_MAG
-    type_id: 4
-    section: STR_NOT_AVAILABLE
-  - id: STR_MAULER
-    type_id: 4
-    section: STR_ALIEN_ARTIFACTS
-    text: STR_MAULER_UFOPEDIA
-  - id: STR_MAULER_MAG
-    type_id: 4
-    section: STR_NOT_AVAILABLE
-  - id: STR_BRUTE_SHOT
-    type_id: 4
-    section: STR_ALIEN_ARTIFACTS
-    text: STR_BRUTE_SHOT_UFOPEDIA
-  - id: STR_BRUTE_SHOT_GRENADE_RACK
-    type_id: 4
-    section: STR_NOT_AVAILABLE
-  - id: STR_CONCUSSION_RIFLE
-    type_id: 4
-    section: STR_ALIEN_ARTIFACTS
-    text: STR_CONCUSSION_RIFLE_UFOPEDIA
-  - id: STR_CONCUSSION_RIFLE_BATTERY
-    type_id: 4
-    section: STR_NOT_AVAILABLE
-  - id: STR_BEAM_RIFLE
-    type_id: 4
-    section: STR_ALIEN_ARTIFACTS
-    text: STR_BEAM_RIFLE_UFOPEDIA
-  - id: STR_BEAM_RIFLE_BATTERY
-    type_id: 4
-    section: STR_NOT_AVAILABLE
-  - id: STR_SKEWER
-    type_id: 4
-    section: STR_ALIEN_ARTIFACTS
-    text: STR_SKEWER_UFOPEDIA
-  - id: STR_SKEWER_SPIKE
-    type_id: 4
-    section: STR_NOT_AVAILABLE
-  - id: STR_GRAVITY_HAMMER
-    type_id: 4
-    section: STR_ALIEN_ARTIFACTS
-    text: STR_GRAVITY_HAMMER_UFOPEDIA
-  - id: STR_GRAVITY_HAMMER_BATTERY
-    type_id: 4
-    section: STR_NOT_AVAILABLE
-  - id: STR_SPIKE_GRENADE
-    type_id: 4
-    section: STR_ALIEN_ARTIFACTS
-    text: STR_SPIKE_GRENADE_UFOPEDIA
-  - id: STR_INCENDIARY_GRENADE
-    type_id: 4
-    section: STR_ALIEN_ARTIFACTS
-    text: STR_INCENDIARY_GRENADE_UFOPEDIA
+
 ###############################
 ##### COVENANT WEAPONS #######
 ##############################
@@ -766,6 +770,12 @@ extraSprites:
     height: 200
     files:
       0: Resources/Pedia/GRUNT_MINOR_REPORT_IMAGE.PNG
+  - type: JIRALHANAE_MINOR_REPORT_IMAGE
+    singleImage: true
+    width: 320
+    height: 200
+    files:
+      0: Resources/Pedia/JIRALHANAE_MINOR_REPORT_IMAGE.PNG
 ####################################
   - type: ODST_DROPPOD_TACTIC_IMAGE
     singleImage: true
