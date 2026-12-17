@@ -1490,6 +1490,148 @@ items:
     battleType: 2
     armor: 12
 
+  - type: STR_SPIKER       #Type-25 Spike Rifle
+    categories: [STR_WEAPONS, STR_FIREARMS, STR_ASSAULT_RIFLES, STR_COVENANT_EQUIPMENT]
+    #costBuy: 1     #--DEBUG--
+    costSell: 68000
+    size: 0.2         # size in gen. stores
+    invWidth: 2       # 2x3 in inventory.
+    invHeight: 3
+    battleType: 1     # 1 = firearm
+    weight: 12
+    twoHanded: true
+    compatibleAmmo:         #Battle Stats
+      - STR_SPIKER_MAG
+    confAuto:
+      shots: 6
+      name: STR_FULL_AUTO
+      shortName: STR_FULL_AUTO
+      followProjectiles: true
+      spendPerShot: 1
+    confSnap:
+      shots: 3
+      name: STR_SHORT_BURST
+      shortName: STR_BURST
+      followProjectiles: true
+      spendPerShot: 1
+    confAimed:
+      shots: 2
+      name: STR_DOUBLE_TAP
+      shortName: STR_DOUBLE_TAP
+      followProjectiles: true
+      spendPerShot: 1
+    accuracyAuto: 16        #
+    accuracySnap: 30        #
+    accuracyAimed: 48       #
+    tuAuto: 14              #
+    tuSnap: 14              #
+    tuAimed: 16             #
+    accuracyMelee: 90       # bayonet blades
+    tuMelee: 12
+    meleeAnimation: 150
+    meleePower: 55
+    meleeAlter:
+      RandomType: 3
+      ArmorEffectiveness: 0.8
+      ToArmorPre: 0.3
+      ToWound: 1.4
+      ToMorale: 1.3
+    maxRange: 80            #
+    aimRange: 16            #
+    snapRange: 8            #
+    dropoff: 9              #
+    fireSound: [206, 207, 208]          #
+    reloadSound: [209, 210, 211]
+    bigSprite: 760    #inventory sprite
+    floorSprite: 760  #battlescape floor sprite
+    handSprite: 760
+  - type: STR_SPIKER_MAG         #T25 spike drum
+    categories: [STR_WEAPONS, STR_FIREARMS, STR_ASSAULT_RIFLES, STR_MAGAZINES, STR_COVENANT_EQUIPMENT]
+    size: 0.1
+    #costBuy: 1      #--DEBUG--
+    costSell: 1450
+    weight: 4
+    bigSprite: 768
+    floorSprite: 768
+    hitSound: [350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371]
+    hitAnimation: 26
+    bulletSprite: 26
+    bulletSpeed: 20
+    power: 26
+    damageAlter:
+      RandomType: 3
+      ArmorEffectiveness: 0.9
+      ToArmorPre: 0.4
+      ToWound: 1.5
+      ToHealth: 1.2
+      ToMorale: 1.2
+      ToMana: 0.8
+    damageType: 1
+    clipSize: 40
+    battleType: 2
+    armor: 12
+
+  - type: STR_BEAM_RIFLE       #Type-50 Particle Beam Rifle
+    categories: [STR_WEAPONS, STR_FIREARMS, STR_SNIPER_RIFLES, STR_COVENANT_EQUIPMENT]
+    #costBuy: 1     #--DEBUG--
+    costSell: 168000
+    size: 0.3         # size in gen. stores
+    invWidth: 1       # 1x3 in inventory.
+    invHeight: 3
+    battleType: 1     # 1 = firearm
+    weight: 10
+    twoHanded: true
+    compatibleAmmo:         #Battle Stats
+      - STR_BEAM_RIFLE_BATTERY
+    confSnap:
+      shots: 1
+      name: STR_SINGLE_SHOT
+      spendPerShot: 1
+    confAimed:
+      shots: 1
+      name: STR_AIMED_SHOT
+      spendPerShot: 1
+    accuracySnap: 62        #
+    accuracyAimed: 110      #
+    tuSnap: 26              #
+    tuAimed: 46             #
+    kneelBonus: 120
+    maxRange: 250           #
+    aimRange: 120           #
+    snapRange: 30           #
+    minRange: 4             #
+    dropoff: 2              #
+    fireSound: [230, 231]               #
+    reloadSound: [232, 233, 234]
+    bigSprite: 992    #inventory sprite
+    floorSprite: 992  #battlescape floor sprite
+    handSprite: 992
+  - type: STR_BEAM_RIFLE_BATTERY         #T50 beam cell
+    categories: [STR_WEAPONS, STR_FIREARMS, STR_SNIPER_RIFLES, STR_BATTERIES, STR_COVENANT_EQUIPMENT]
+    size: 0.1
+    #costBuy: 1      #--DEBUG--
+    costSell: 2600
+    weight: 3
+    bigSprite: 1016
+    floorSprite: 1016
+    hitSound: [375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389, 390, 391, 392, 393, 394, 395, 396, 397, 398, 399, 400, 401, 402, 403, 404]
+    hitAnimation: 140
+    bulletSprite: 18
+    bulletSpeed: 40
+    power: 115
+    damageAlter:
+      RandomType: 3
+      ArmorEffectiveness: 0.5
+      ToArmorPre: 0.6
+      ToHealth: 1.3
+      ToWound: 1.2
+      ToMorale: 1.4
+      ToMana: 2.0
+    damageType: 4
+    clipSize: 8
+    battleType: 2
+    armor: 12
+
   - type: STR_PLASMA_CARBINE # Type-51 Carbine
     categories: [STR_WEAPONS, STR_FIREARMS, STR_BATTLE_RIFLES_DMRS, STR_COVENANT_EQUIPMENT]
     size: 0.2
@@ -1783,224 +1925,6 @@ items:
     battleType: 2
     armor: 12
 
-  - type: STR_FUEL_ROD_GUN
-    categories: [STR_WEAPONS, STR_FIREARMS, STR_ARTILLERY, STR_COVENANT_EQUIPMENT]
-    size: 0.3
-    costSell: 14400
-    weight: 16
-    bigSprite: 832
-    floorSprite: 832
-    handSprite: 832
-    bulletSprite: 17
-    fireSound: 238
-    compatibleAmmo:
-      - STR_FUEL_ROD_GUN_RACK
-    accuracyAimed: 120
-    tuAimed: 66
-    battleType: 1
-    twoHanded: true
-    arcingShot: true
-    invWidth: 2
-    invHeight: 3
-    recoveryPoints: 5
-    armor: 40
-  - type: STR_FUEL_ROD_GUN_RACK
-    categories: [STR_WEAPONS, STR_FIREARMS, STR_ARTILLERY, STR_BATTERIES, STR_COVENANT_EQUIPMENT]
-    size: 0.2
-    costSell: 1702
-    weight: 3
-    bigSprite: 840
-    floorSprite: 840
-    hitSound: 0
-    power: 300
-    blastRadius: 2
-    powerForAnimation: 80
-    hitAnimation: 220
-    damageType: 3
-    damageAlter:
-      IgnoreOverKill: false
-      ArmorEffectiveness: 0.75
-      ToArmorPre: 0.3
-      RadiusReduction: 40
-      IgnoreSelfDestruct: true
-      ToWound: 1.3
-      RandomWound: true
-      ToTile: 0.90
-      ToStun: 1.2
-      ToMana: 2.0
-    clipSize: 5
-    battleType: 2
-    invWidth: 1
-    invHeight: 2
-    recoveryPoints: 1
-#    listOrder: 248
-
-  - type: STR_PLASMA_GRENADE #see scripts/plasma grenade
-
-  - type: STR_ENERGY_SWORD # Type-1 Energy Sword
-    categories: [STR_WEAPONS, STR_MELEE, STR_COVENANT_EQUIPMENT]
-    size: 0.2
-    costSell: 35000
-    weight: 6
-    bigSprite: 936
-    floorSprite: 936
-    handSprite: 936
-    meleeHitSound: [223, 224, 225, 226, 227, 228]
-    meleeAnimation: 150
-    reloadSound: 229
-    compatibleAmmo:
-      - STR_ENERGY_SWORD_BATTERY
-    accuracyMelee: 100
-    tuMelee: 15
-    confMelee:
-      spendPerShot: 10
-      name: STR_CUT  
-    battleType: 3
-    twoHanded: false
-    invWidth: 2
-    invHeight: 3
-    maxRange: 2
-    aimRange: 2
-    snapRange: 1
-    hidePower: true
-
-  - type: STR_ENERGY_SWORD_BATTERY         #
-    categories: [STR_WEAPONS, STR_MELEE, STR_BATTERIES, STR_COVENANT_EQUIPMENT]
-    size: 0.1
-    #costBuy: 1      #--DEBUG--
-    costSell: 12000
-    weight: 2
-    bigSprite: 944
-    floorSprite: 928
-    damageType: 5
-    meleeAnimation: 150
-    meleePower: 550
-    power: 500
-    meleeAlter:
-      RandomType: 3
-      ArmorEffectiveness: 0.5
-      ToArmorPre: 0.5
-      ToMorale: 1.2
-      ToMana: 3.0
-    clipSize: 100
-    battleType: 2
-    armor: 12
-
-  - type: STR_MINOR_SHIELD_GAUNTLET
-    categories: [STR_WEAPONS, STR_MELEE, STR_COVENANT_EQUIPMENT]
-    size: 0.5
-    weight: 10
-    costSell: 12000
-    bigSprite: 952
-    handSprite: 952
-    floorSprite: 952
-    flatRate: true
-    hidePower: true
-    battleType: 3
-    clipSize: -1
-    invWidth: 2
-    invHeight: 3
-
-  - type: STR_MAJOR_SHIELD_GAUNTLET
-    categories: [STR_WEAPONS, STR_MELEE, STR_COVENANT_EQUIPMENT]
-    size: 0.5
-    weight: 10
-    costSell: 22000
-    bigSprite: 960
-    handSprite: 960
-    floorSprite: 960
-    flatRate: true
-    hidePower: true
-    battleType: 3
-    clipSize: -1
-    invWidth: 2
-    invHeight: 3
-
-
-#############################################
-########## JIRALHANAE WEAPONRY #############
-###########################################
-
-  - type: STR_SPIKER       #Type-25 Spike Rifle
-    categories: [STR_WEAPONS, STR_FIREARMS, STR_ASSAULT_RIFLES, STR_COVENANT_EQUIPMENT]
-    #costBuy: 1     #--DEBUG--
-    costSell: 68000
-    size: 0.2         # size in gen. stores
-    invWidth: 2       # 2x3 in inventory.
-    invHeight: 3
-    battleType: 1     # 1 = firearm
-    weight: 12
-    twoHanded: true
-    compatibleAmmo:         #Battle Stats
-      - STR_SPIKER_MAG
-    confAuto:
-      shots: 6
-      name: STR_FULL_AUTO
-      shortName: STR_FULL_AUTO
-      followProjectiles: true
-      spendPerShot: 1
-    confSnap:
-      shots: 3
-      name: STR_SHORT_BURST
-      shortName: STR_BURST
-      followProjectiles: true
-      spendPerShot: 1
-    confAimed:
-      shots: 2
-      name: STR_DOUBLE_TAP
-      shortName: STR_DOUBLE_TAP
-      followProjectiles: true
-      spendPerShot: 1
-    accuracyAuto: 16        #
-    accuracySnap: 30        #
-    accuracyAimed: 48       #
-    tuAuto: 14              #
-    tuSnap: 14              #
-    tuAimed: 16             #
-    accuracyMelee: 90       # bayonet blades
-    tuMelee: 12
-    meleeAnimation: 150
-    meleePower: 55
-    meleeAlter:
-      RandomType: 3
-      ArmorEffectiveness: 0.8
-      ToArmorPre: 0.3
-      ToWound: 1.4
-      ToMorale: 1.3
-    maxRange: 80            #
-    aimRange: 16            #
-    snapRange: 8            #
-    dropoff: 9              #
-    fireSound: [206, 207, 208]          #
-    reloadSound: [209, 210, 211]
-    bigSprite: 760    #inventory sprite
-    floorSprite: 760  #battlescape floor sprite
-    handSprite: 760
-  - type: STR_SPIKER_MAG         #T25 spike drum
-    categories: [STR_WEAPONS, STR_FIREARMS, STR_ASSAULT_RIFLES, STR_MAGAZINES, STR_COVENANT_EQUIPMENT]
-    size: 0.1
-    #costBuy: 1      #--DEBUG--
-    costSell: 1450
-    weight: 4
-    bigSprite: 768
-    floorSprite: 768
-    hitSound: [350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371]
-    hitAnimation: 26
-    bulletSprite: 26
-    bulletSpeed: 20
-    power: 26
-    damageAlter:
-      RandomType: 3
-      ArmorEffectiveness: 0.9
-      ToArmorPre: 0.4
-      ToWound: 1.5
-      ToHealth: 1.2
-      ToMorale: 1.2
-      ToMana: 0.8
-    damageType: 1
-    clipSize: 40
-    battleType: 2
-    armor: 12
 
   - type: STR_MAULER       #Type-52 Pistol
     categories: [STR_WEAPONS, STR_FIREARMS, STR_SHOTGUNS, STR_HANDGUNS, STR_COVENANT_EQUIPMENT]
@@ -2064,6 +1988,58 @@ items:
     clipSize: 5
     battleType: 2
     armor: 12
+
+  - type: STR_FUEL_ROD_GUN
+    categories: [STR_WEAPONS, STR_FIREARMS, STR_ARTILLERY, STR_COVENANT_EQUIPMENT]
+    size: 0.3
+    costSell: 14400
+    weight: 16
+    bigSprite: 832
+    floorSprite: 832
+    handSprite: 832
+    bulletSprite: 17
+    fireSound: 238
+    compatibleAmmo:
+      - STR_FUEL_ROD_GUN_RACK
+    accuracyAimed: 120
+    tuAimed: 66
+    battleType: 1
+    twoHanded: true
+    arcingShot: true
+    invWidth: 2
+    invHeight: 3
+    recoveryPoints: 5
+    armor: 40
+  - type: STR_FUEL_ROD_GUN_RACK
+    categories: [STR_WEAPONS, STR_FIREARMS, STR_ARTILLERY, STR_BATTERIES, STR_COVENANT_EQUIPMENT]
+    size: 0.2
+    costSell: 1702
+    weight: 3
+    bigSprite: 840
+    floorSprite: 840
+    hitSound: 0
+    power: 300
+    blastRadius: 2
+    powerForAnimation: 80
+    hitAnimation: 220
+    damageType: 3
+    damageAlter:
+      IgnoreOverKill: false
+      ArmorEffectiveness: 0.75
+      ToArmorPre: 0.3
+      RadiusReduction: 40
+      IgnoreSelfDestruct: true
+      ToWound: 1.3
+      RandomWound: true
+      ToTile: 0.90
+      ToStun: 1.2
+      ToMana: 2.0
+    clipSize: 5
+    battleType: 2
+    invWidth: 1
+    invHeight: 2
+    recoveryPoints: 1
+#    listOrder: 248
 
   - type: STR_BRUTE_SHOT       #Type-25 Grenade Launcher
     categories: [STR_WEAPONS, STR_FIREARMS, STR_ARTILLERY, STR_GRENADES, STR_COVENANT_EQUIPMENT]
@@ -2137,132 +2113,6 @@ items:
     invHeight: 2
     recoveryPoints: 1
 
-  - type: STR_CONCUSSION_RIFLE       #Type-50 Concussion Rifle
-    categories: [STR_WEAPONS, STR_FIREARMS, STR_ARTILLERY, STR_COVENANT_EQUIPMENT]
-    #costBuy: 1     #--DEBUG--
-    costSell: 118000
-    size: 0.2         # size in gen. stores
-    invWidth: 2       # 2x3 in inventory.
-    invHeight: 3
-    battleType: 1     # 1 = firearm
-    weight: 14
-    twoHanded: true
-    arcingShot: true
-    compatibleAmmo:         #Battle Stats
-      - STR_CONCUSSION_RIFLE_BATTERY
-    confSnap:
-      shots: 1
-      name: STR_SINGLE_SHOT
-      spendPerShot: 1
-    confAimed:
-      shots: 1
-      name: STR_AIMED_SHOT
-      spendPerShot: 1
-    accuracySnap: 48        #
-    accuracyAimed: 72       #
-    tuSnap: 22              #
-    tuAimed: 38             #
-    maxRange: 110           #
-    aimRange: 28            #
-    snapRange: 12           #
-    dropoff: 4              #
-    fireSound: [215, 216, 217]          #
-    reloadSound: [220, 221, 222]
-    bigSprite: 872    #inventory sprite
-    floorSprite: 872  #battlescape floor sprite
-    handSprite: 872
-  - type: STR_CONCUSSION_RIFLE_BATTERY         #T50 concussion cell
-    categories: [STR_WEAPONS, STR_FIREARMS, STR_ARTILLERY, STR_BATTERIES, STR_COVENANT_EQUIPMENT]
-    size: 0.1
-    #costBuy: 1      #--DEBUG--
-    costSell: 2100
-    weight: 4
-    bigSprite: 880
-    floorSprite: 880
-    hitSound: [375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389, 390, 391, 392, 393, 394, 395, 396, 397, 398, 399, 400, 401, 402, 403, 404]
-    hitAnimation: 210
-    bulletSprite: 23
-    bulletSpeed: 12
-    explosionSpeed: 6
-    power: 80
-    blastRadius: 2
-    powerForAnimation: 45
-    damageAlter:
-      RandomType: 3
-      ArmorEffectiveness: 0.6
-      ToArmorPre: 0.4
-      RadiusReduction: 45
-      ToMorale: 1.6
-      ToStun: 1.6
-      ToMana: 2.0
-      ToTile: 0.60
-      FixRadius: 2
-    damageType: 5
-    clipSize: 6
-    battleType: 2
-    armor: 12
-
-  - type: STR_BEAM_RIFLE       #Type-50 Particle Beam Rifle
-    categories: [STR_WEAPONS, STR_FIREARMS, STR_SNIPER_RIFLES, STR_COVENANT_EQUIPMENT]
-    #costBuy: 1     #--DEBUG--
-    costSell: 168000
-    size: 0.3         # size in gen. stores
-    invWidth: 1       # 1x3 in inventory.
-    invHeight: 3
-    battleType: 1     # 1 = firearm
-    weight: 10
-    twoHanded: true
-    compatibleAmmo:         #Battle Stats
-      - STR_BEAM_RIFLE_BATTERY
-    confSnap:
-      shots: 1
-      name: STR_SINGLE_SHOT
-      spendPerShot: 1
-    confAimed:
-      shots: 1
-      name: STR_AIMED_SHOT
-      spendPerShot: 1
-    accuracySnap: 62        #
-    accuracyAimed: 110      #
-    tuSnap: 26              #
-    tuAimed: 46             #
-    kneelBonus: 120
-    maxRange: 250           #
-    aimRange: 120           #
-    snapRange: 30           #
-    minRange: 4             #
-    dropoff: 2              #
-    fireSound: [230, 231]               #
-    reloadSound: [232, 233, 234]
-    bigSprite: 992    #inventory sprite
-    floorSprite: 992  #battlescape floor sprite
-    handSprite: 992
-  - type: STR_BEAM_RIFLE_BATTERY         #T50 beam cell
-    categories: [STR_WEAPONS, STR_FIREARMS, STR_SNIPER_RIFLES, STR_BATTERIES, STR_COVENANT_EQUIPMENT]
-    size: 0.1
-    #costBuy: 1      #--DEBUG--
-    costSell: 2600
-    weight: 3
-    bigSprite: 1016
-    floorSprite: 1016
-    hitSound: [375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389, 390, 391, 392, 393, 394, 395, 396, 397, 398, 399, 400, 401, 402, 403, 404]
-    hitAnimation: 140
-    bulletSprite: 18
-    bulletSpeed: 40
-    power: 115
-    damageAlter:
-      RandomType: 3
-      ArmorEffectiveness: 0.5
-      ToArmorPre: 0.6
-      ToHealth: 1.3
-      ToWound: 1.2
-      ToMorale: 1.4
-      ToMana: 2.0
-    damageType: 4
-    clipSize: 8
-    battleType: 2
-    armor: 12
-
   - type: STR_SKEWER       #Type-71 Skewer
     categories: [STR_WEAPONS, STR_FIREARMS, STR_ARTILLERY, STR_SNIPER_RIFLES, STR_COVENANT_EQUIPMENT]
     #costBuy: 1     #--DEBUG--
@@ -2330,60 +2180,72 @@ items:
     armor: 20
     recoveryPoints: 1
 
-  - type: STR_GRAVITY_HAMMER # Type-2 Gravity Hammer
-    categories: [STR_WEAPONS, STR_MELEE, STR_COVENANT_EQUIPMENT]
-    size: 0.4
-    costSell: 145000
-    weight: 22
-    bigSprite: 1120
-    floorSprite: 1120
-    handSprite: 1120
-    meleeHitSound: [223, 224, 225, 226, 227, 228]
-    meleeAnimation: 150
-    reloadSound: 229
-    compatibleAmmo:
-      - STR_GRAVITY_HAMMER_BATTERY
-    accuracyMelee: 95
-    tuMelee: 25
-    confMelee:
-      spendPerShot: 20
-      name: STR_SMASH
-    battleType: 3
-    twoHanded: true
-    invWidth: 2
+  - type: STR_CONCUSSION_RIFLE       #Type-50 Concussion Rifle
+    categories: [STR_WEAPONS, STR_FIREARMS, STR_ARTILLERY, STR_COVENANT_EQUIPMENT]
+    #costBuy: 1     #--DEBUG--
+    costSell: 118000
+    size: 0.2         # size in gen. stores
+    invWidth: 2       # 2x3 in inventory.
     invHeight: 3
-    maxRange: 2
-    aimRange: 2
-    snapRange: 1
-    hidePower: true
-    armor: 45
-  - type: STR_GRAVITY_HAMMER_BATTERY         #T2 gravitic cell
-    categories: [STR_WEAPONS, STR_MELEE, STR_BATTERIES, STR_COVENANT_EQUIPMENT]
-    size: 0.2
+    battleType: 1     # 1 = firearm
+    weight: 14
+    twoHanded: true
+    arcingShot: true
+    compatibleAmmo:         #Battle Stats
+      - STR_CONCUSSION_RIFLE_BATTERY
+    confSnap:
+      shots: 1
+      name: STR_SINGLE_SHOT
+      spendPerShot: 1
+    confAimed:
+      shots: 1
+      name: STR_AIMED_SHOT
+      spendPerShot: 1
+    accuracySnap: 48        #
+    accuracyAimed: 72       #
+    tuSnap: 22              #
+    tuAimed: 38             #
+    maxRange: 110           #
+    aimRange: 28            #
+    snapRange: 12           #
+    dropoff: 4              #
+    fireSound: [215, 216, 217]          #
+    reloadSound: [220, 221, 222]
+    bigSprite: 872    #inventory sprite
+    floorSprite: 872  #battlescape floor sprite
+    handSprite: 872
+  - type: STR_CONCUSSION_RIFLE_BATTERY         #T50 concussion cell
+    categories: [STR_WEAPONS, STR_FIREARMS, STR_ARTILLERY, STR_BATTERIES, STR_COVENANT_EQUIPMENT]
+    size: 0.1
     #costBuy: 1      #--DEBUG--
-    costSell: 16000
+    costSell: 2100
     weight: 4
-    bigSprite: 1128
-    floorSprite: 1128
-    damageType: 7
-    meleeAnimation: 150
-    meleePower: 420
-    power: 380
-    meleeAlter:
+    bigSprite: 880
+    floorSprite: 880
+    hitSound: [375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389, 390, 391, 392, 393, 394, 395, 396, 397, 398, 399, 400, 401, 402, 403, 404]
+    hitAnimation: 210
+    bulletSprite: 23
+    bulletSpeed: 12
+    explosionSpeed: 6
+    power: 80
+    blastRadius: 2
+    powerForAnimation: 45
+    damageAlter:
       RandomType: 3
-      ArmorEffectiveness: 1.3
-      ToArmorPre: 0.8
-      ToHealth: 1.3
-      ToWound: 1.5
-      RandomWound: true
-      ToMorale: 2.5
-      ToStun: 1.8
-      ToTile: 1.5
-      ToMana: 1.5
-    clipSize: 100
+      ArmorEffectiveness: 0.6
+      ToArmorPre: 0.4
+      RadiusReduction: 45
+      ToMorale: 1.6
+      ToStun: 1.6
+      ToMana: 2.0
+      ToTile: 0.60
+      FixRadius: 2
+    damageType: 5
+    clipSize: 6
     battleType: 2
     armor: 12
 
+  - type: STR_PLASMA_GRENADE #see scripts/plasma grenade
   - type: STR_SPIKE_GRENADE #Type-2 Antipersonnel Fragmentation Grenade
     categories: [STR_WEAPONS, STR_GADGETS, STR_GRENADES, STR_COVENANT_EQUIPMENT]
     size: 0.1
@@ -2439,6 +2301,139 @@ items:
     vaporColorSurface: 5
     vaporDensitySurface: 4
     vaporProbabilitySurface: 100
+
+  - type: STR_ENERGY_SWORD # Type-1 Energy Sword
+    categories: [STR_WEAPONS, STR_MELEE, STR_COVENANT_EQUIPMENT]
+    size: 0.2
+    costSell: 35000
+    weight: 6
+    bigSprite: 936
+    floorSprite: 936
+    handSprite: 936
+    meleeHitSound: [223, 224, 225, 226, 227, 228]
+    meleeAnimation: 150
+    reloadSound: 229
+    compatibleAmmo:
+      - STR_ENERGY_SWORD_BATTERY
+    accuracyMelee: 100
+    tuMelee: 15
+    confMelee:
+      spendPerShot: 10
+      name: STR_CUT  
+    battleType: 3
+    twoHanded: false
+    invWidth: 2
+    invHeight: 3
+    maxRange: 2
+    aimRange: 2
+    snapRange: 1
+    hidePower: true
+
+  - type: STR_ENERGY_SWORD_BATTERY         #
+    categories: [STR_WEAPONS, STR_MELEE, STR_BATTERIES, STR_COVENANT_EQUIPMENT]
+    size: 0.1
+    #costBuy: 1      #--DEBUG--
+    costSell: 12000
+    weight: 2
+    bigSprite: 944
+    floorSprite: 928
+    damageType: 5
+    meleeAnimation: 150
+    meleePower: 550
+    power: 500
+    meleeAlter:
+      RandomType: 3
+      ArmorEffectiveness: 0.5
+      ToArmorPre: 0.5
+      ToMorale: 1.2
+      ToMana: 3.0
+    clipSize: 100
+    battleType: 2
+    armor: 12
+
+  - type: STR_GRAVITY_HAMMER # Type-2 Gravity Hammer
+    categories: [STR_WEAPONS, STR_MELEE, STR_COVENANT_EQUIPMENT]
+    size: 0.4
+    costSell: 145000
+    weight: 22
+    bigSprite: 1120
+    floorSprite: 1120
+    handSprite: 1120
+    meleeHitSound: [223, 224, 225, 226, 227, 228]
+    meleeAnimation: 150
+    reloadSound: 229
+    compatibleAmmo:
+      - STR_GRAVITY_HAMMER_BATTERY
+    accuracyMelee: 95
+    tuMelee: 25
+    confMelee:
+      spendPerShot: 20
+      name: STR_SMASH
+    battleType: 3
+    twoHanded: true
+    invWidth: 2
+    invHeight: 3
+    maxRange: 2
+    aimRange: 2
+    snapRange: 1
+    hidePower: true
+    armor: 45
+  - type: STR_GRAVITY_HAMMER_BATTERY         #T2 gravitic cell
+    categories: [STR_WEAPONS, STR_MELEE, STR_BATTERIES, STR_COVENANT_EQUIPMENT]
+    size: 0.2
+    #costBuy: 1      #--DEBUG--
+    costSell: 16000
+    weight: 4
+    bigSprite: 1128
+    floorSprite: 1128
+    damageType: 7
+    meleeAnimation: 150
+    meleePower: 420
+    power: 380
+    meleeAlter:
+      RandomType: 3
+      ArmorEffectiveness: 1.3
+      ToArmorPre: 0.8
+      ToHealth: 1.3
+      ToWound: 1.5
+      RandomWound: true
+      ToMorale: 2.5
+      ToStun: 1.8
+      ToTile: 1.5
+      ToMana: 1.5
+    clipSize: 100
+    battleType: 2
+    armor: 12
+
+  - type: STR_MINOR_SHIELD_GAUNTLET
+    categories: [STR_WEAPONS, STR_MELEE, STR_COVENANT_EQUIPMENT]
+    size: 0.5
+    weight: 10
+    costSell: 12000
+    bigSprite: 952
+    handSprite: 952
+    floorSprite: 952
+    flatRate: true
+    hidePower: true
+    battleType: 3
+    clipSize: -1
+    invWidth: 2
+    invHeight: 3
+
+  - type: STR_MAJOR_SHIELD_GAUNTLET
+    categories: [STR_WEAPONS, STR_MELEE, STR_COVENANT_EQUIPMENT]
+    size: 0.5
+    weight: 10
+    costSell: 22000
+    bigSprite: 960
+    handSprite: 960
+    floorSprite: 960
+    flatRate: true
+    hidePower: true
+    battleType: 3
+    clipSize: -1
+    invWidth: 2
+    invHeight: 3
 
   - type: STR_PLASMA_GHOST_CANNON       #Type 2 Plasma Cannon
     categories: [STR_WEAPONS, STR_FIREARMS, STR_ASSAULT_RIFLES, STR_COVENANT_EQUIPMENT]
