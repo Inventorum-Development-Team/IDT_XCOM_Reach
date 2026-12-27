@@ -311,8 +311,8 @@ items:
 
   - type: STR_DROP_SHIELD_CORPSE
     weight: 25
-    bigSprite: 2013
-    floorSprite: 2013
+    bigSprite: 1998
+    floorSprite: 1998
     invWidth: 2
     invHeight: 2
     battleType: 11
@@ -320,8 +320,8 @@ items:
     armor: 40
   - type: STR_HOLOGRAM_CORPSE
     weight: 25
-    bigSprite: 2014
-    floorSprite: 2014
+    bigSprite: 1999
+    floorSprite: 1999
     invWidth: 2
     invHeight: 1
     battleType: 11
@@ -348,12 +348,12 @@ extraSprites:
       104: Resources/ArmorAbilities/BigHolo.png
       105: Resources/ArmorAbilities/BigArmorLock.png
       106: Resources/ArmorAbilities/BigJetpack.png
-      2013: Resources/ArmorAbilities/BigShieldCorpse.png
-      2014: Resources/ArmorAbilities/BigHologramCorpse.png
+      1998: Resources/ArmorAbilities/BigShieldCorpse.png
+      1999: Resources/ArmorAbilities/BigHologramCorpse.png
   - type: FLOOROB.PCK
     files:
-      2013: Resources/ArmorAbilities/FloorShieldCorpse.png
-      2014: Resources/ArmorAbilities/FloorHologramCorpse.png
+      1998: Resources/ArmorAbilities/FloorShieldCorpse.png
+      1999: Resources/ArmorAbilities/FloorHologramCorpse.png
 
   - type: SPICONS.DAT #ignoreDuplicate
     width: 32
