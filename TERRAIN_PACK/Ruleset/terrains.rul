@@ -1812,7 +1812,7 @@ terrains:
     name: DOWNTOWN
     mapDataSets:
       - BLANKS
-      - FRNITURE
+      - FRNITURE_HALO
       - DOWNTOWNROADS
       - DOWNTOWNURBAN
       - PORTROADS
@@ -1900,9 +1900,9 @@ terrains:
     mapDataSets:
       - BLANKS
       - ROADS
-      - URBITS
-      - URBAN
-      - FRNITURE
+      - URBITS_HALO
+      - URBAN_HALO
+      - FRNITURE_HALO
       - MADDECOR
     civilianTypes:
       - MALE_CIVILIAN
@@ -2777,7 +2777,7 @@ terrains:
       - PORTROADS
       - PORTURBITS
       - ROADS
-      - URBITS
+      - URBITS_HALO
     civilianTypes:
       - MALE_CIVILIAN
       - FEMALE_CIVILIAN
@@ -3014,9 +3014,9 @@ terrains:
     mapDataSets:
       - BLANKS
       - ROADS
-      - URBITS
-      - URBAN
-      - FRNITURE
+      - URBITS_HALO
+      - URBAN_HALO
+      - FRNITURE_HALO
       - MADDECOR
     civilianTypes:
       - MALE_CIVILIAN
@@ -3152,7 +3152,7 @@ terrains:
       - ROADS_SNOW
       - URBITS_SNOW
       - URBAN_SNOW
-      - FRNITURE
+      - FRNITURE_HALO
       - MADDECOR
   - name: MADCITY_UFO #DONE
     refNode: *MADCITY
@@ -3164,7 +3164,7 @@ terrains:
       - ROADS_SNOW
       - URBITS_SNOW
       - URBAN_SNOW
-      - FRNITURE
+      - FRNITURE_HALO
       - MADDECOR
     script: MADURBANUFO
   - &MARS
@@ -3312,8 +3312,8 @@ terrains:
       - BLANKS
       - JUNGLE
       - BARN
-      - FRNITURE
-      - URBITS
+      - FRNITURE_HALO
+      - URBITS_HALO
       - CULTIVAT
     civilianTypes:
       - MALE_CIVILIAN
@@ -3573,9 +3573,9 @@ terrains:
     mapDataSets:
       - BLANKS
       - ROADS
-      - URBITS
-      - URBAN
-      - FRNITURE
+      - URBITS_HALO
+      - URBAN_HALO
+      - FRNITURE_HALO
       - MADDECOR
     civilianTypes:
       - MALE_CIVILIAN
@@ -3605,8 +3605,8 @@ terrains:
       - PORTROADS
       - PORTURBITS
       - ROADS
-      - URBITS
-      - FRNITURE
+      - URBITS_HALO
+      - FRNITURE_HALO
     civilianTypes:
       - MALE_CIVILIAN
       - FEMALE_CIVILIAN
@@ -3888,9 +3888,9 @@ terrains:
     mapDataSets:
       - BLANKS
       - ROADS
-      - URBITS
-      - URBAN
-      - FRNITURE
+      - URBITS_HALO
+      - URBAN_HALO
+      - FRNITURE_HALO
       - DECKSHIPC
       - LINERSHIPC
       - PORTBITS
@@ -4141,7 +4141,7 @@ terrains:
       - PORTROADS
       - PORTURBITS
       - ROADS
-      - URBITS
+      - URBITS_HALO
       - SEAURBAN
       - SEABITS
     civilianTypes:
@@ -4455,7 +4455,7 @@ terrains:
       - PORTROADS
       - PORTURBITS
       - ROADS
-      - URBITS
+      - URBITS_HALO
       - SEAURBAN
       - SEABITS
     civilianTypes:
@@ -4828,7 +4828,7 @@ terrains:
       - PORTROADS
       - PORTURBITS
       - ROADS
-      - URBITS
+      - URBITS_HALO
       - SEAURBAN
       - SEABITS
     civilianTypes:
@@ -4917,7 +4917,7 @@ terrains:
       - PORTROADS
       - PORTURBITS
       - ROADS
-      - URBITS
+      - URBITS_HALO
       - SEAURBAN
       - SEABITS
     script: PORTINDUSTRIALURBAN
@@ -5290,9 +5290,9 @@ terrains:
     mapDataSets:
       - BLANKS
       - ROADS
-      - URBITS
-      - URBAN
-      - FRNITURE
+      - URBITS_HALO
+      - URBITS_HALO
+      - FRNITURE_HALO
     civilianTypes:
       - MALE_CIVILIAN
       - FEMALE_CIVILIAN
