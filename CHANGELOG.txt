@@ -12,6 +12,7 @@ Changes made:
 * Added HQ Sounds by Daedalus and Hellrazor
 * Rearranged initial crafts, Falcon is first, Paris-class Heavy Frigate is second 
 * Reskin to classic URBAN tileset into a more sci-fi style, by efrenespartano
+* Smoother Covenant ship interior, by efrenespartano
 
 2-November-2026: v1.4
 Changes made:
