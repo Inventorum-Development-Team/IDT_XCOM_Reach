@@ -180,6 +180,12 @@ research:
     dependencies:
       - STR_ALIENS_ONLY
 
+  - name: STR_IMPOSSIBLE_RESEARCH
+    cost: 999
+    points: 1
+    dependencies:
+      - STR_ALIENS_ONLY
+
 manufacture:
   - delete: STR_FIRESTORM
   - delete: STR_LIGHTNING
@@ -381,6 +387,10 @@ items:
       - STR_ALIENS_ONLY
 
 ufopaedia:
+  - delete: STR_ALIEN_GRENADE
+  - delete: STR_MEDI_KIT
+  - delete: STR_PLASMA_PISTOL
+  - delete: STR_PLASMA_RIFLE
   - delete: STR_SKYRANGER
   - delete: STR_TANK_CANNON
   - delete: STR_TANK_ROCKET_LAUNCHER
