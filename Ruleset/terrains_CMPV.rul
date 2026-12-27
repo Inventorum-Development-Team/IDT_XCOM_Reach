@@ -478,6 +478,7 @@ terrains:
       - COVENANT_WALL02
       - COVENANT_PODS
       - COVENANT_HOLOGRAMS
+      - COVENANT_XOPS_ITEMS2
     mapBlocks:
       - name: CBASE_00 #01 #Command Center W
         width: 20
