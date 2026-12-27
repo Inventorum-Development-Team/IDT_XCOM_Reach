@@ -335,9 +335,9 @@ terrains:
     mapDataSets:
       - BLANKS
       - ROADS
-      - URBITS
-      - URBAN
-      - FRNITURE
+      - URBITS_HALO
+      - URBAN_HALO
+      - FRNITURE_HALO
       - MADDECOR
     civilianTypes:
       - MALE_CIVILIAN
@@ -2948,9 +2948,9 @@ terrains:
     mapDataSets: &SECTION_PORTTFTD_SETS
       - BLANKS
       - PORTROADS
-      - PORTURBITS
+      - PORTURBITS_HALO
       - ROADS
-      - URBITS
+      - URBITS_HALO
       - SEAURBAN
       - SEABITS
 #    civilianTypes: *CIVILIAN_TYPES_STANDARD
@@ -3243,3 +3243,66 @@ terrains:
       - name: MOUNT12
         width: 20
         length: 20
+# Halo reskin
+  - name: URBAN
+    mapDataSets:
+      - BLANKS
+      - ROADS
+      - URBITS_HALO
+      - URBAN_HALO
+      - FRNITURE_HALO
+    civilianTypes:
+      - MALE_CIVILIAN
+      - FEMALE_CIVILIAN
+    script: URBAN
+    mapBlocks:
+      - name: URBAN00
+        width: 10
+        length: 10
+        groups: 2
+      - name: URBAN01
+        width: 10
+        length: 10
+        groups: 3
+      - name: URBAN02
+        width: 10
+        length: 10
+        groups: 4
+      - name: URBAN03
+        width: 10
+        length: 10
+        groups: [0, 1]
+      - name: URBAN04
+        width: 10
+        length: 10
+        groups: [0, 1]
+      - name: URBAN05
+        width: 20
+        length: 20
+      - name: URBAN06
+        width: 20
+        length: 20
+      - name: URBAN07
+        width: 20
+        length: 20
+      - name: URBAN08
+        width: 20
+        length: 20
+      - name: URBAN09
+        width: 20
+        length: 20
+      - name: URBAN14
+        width: 10
+        length: 10
+      - name: URBAN15
+        width: 10
+        length: 10
+      - name: URBAN16
+        width: 10
+        length: 10
+      - name: URBAN17
+        width: 10
+        length: 10
+      - name: URBAN18
+        width: 10
+        length: 10
