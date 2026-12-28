@@ -162,6 +162,12 @@ extraSounds:
       255: Resources/Sounds/WeaponSounds/Covenant/fp_concussion_reload02.wav
       256: Resources/Sounds/WeaponSounds/Covenant/fp_concussion_reload03.wav
       257: Resources/Sounds/WeaponSounds/Covenant/hunter_cannon.wav
+      258: Resources/Sounds/WeaponSounds/Covenant/excavator1.wav
+      259: Resources/Sounds/WeaponSounds/Covenant/excavator2.wav
+      260: Resources/Sounds/WeaponSounds/Covenant/excavator3.wav
+      261: Resources/Sounds/WeaponSounds/Covenant/excavator_reload1.wav
+      262: Resources/Sounds/WeaponSounds/Covenant/excavator_reload2.wav
+      263: Resources/Sounds/WeaponSounds/Covenant/excavator_reload3.wav
 
       301: Resources/Sounds/WeaponSounds/Melee/ar_melee_1a.wav
       302: Resources/Sounds/WeaponSounds/Melee/ar_melee_1b.wav

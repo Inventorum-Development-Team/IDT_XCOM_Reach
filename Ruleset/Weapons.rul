@@ -1497,11 +1497,11 @@ items:
     #costBuy: 1     #--DEBUG--
     costSell: 68000
     size: 0.2         # size in gen. stores
-    invWidth: 2       # 2x3 in inventory.
-    invHeight: 3
+    invWidth: 1       # 1x2 in inventory.
+    invHeight: 2
     battleType: 1     # 1 = firearm
     weight: 12
-    twoHanded: true
+    twoHanded: false
     compatibleAmmo:         #Battle Stats
       - STR_SPIKER_MAG
     confAuto:
@@ -1542,8 +1542,8 @@ items:
     aimRange: 16            #
     snapRange: 8            #
     dropoff: 9              #
-    fireSound: [206, 207, 208]          #
-    reloadSound: [209, 210, 211]
+    fireSound: [245, 246, 247]          #
+    reloadSound: [248, 249, 250]
     bigSprite: 760    #inventory sprite
     floorSprite: 760  #battlescape floor sprite
     handSprite: 760
@@ -1555,7 +1555,7 @@ items:
     weight: 4
     bigSprite: 768
     floorSprite: 768
-    hitSound: [350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371]
+    hitSound: [657, 658, 659, 660, 661]
     hitAnimation: 26
     bulletSprite: 26
     bulletSpeed: 20
@@ -1578,7 +1578,7 @@ items:
     #costBuy: 1     #--DEBUG--
     costSell: 168000
     size: 0.3         # size in gen. stores
-    invWidth: 1       # 1x3 in inventory.
+    invWidth: 2       # 2x3 in inventory.
     invHeight: 3
     battleType: 1     # 1 = firearm
     weight: 10
@@ -1633,6 +1633,9 @@ items:
     clipSize: 8
     battleType: 2
     armor: 12
+    vaporColorSurface: 6
+    vaporDensitySurface: 3
+    vaporProbabilitySurface: 100
 
   - type: STR_PLASMA_CARBINE # Type-51 Carbine
     categories: [STR_WEAPONS, STR_FIREARMS, STR_BATTLE_RIFLES_DMRS, STR_COVENANT_EQUIPMENT]
@@ -1933,7 +1936,7 @@ items:
     #costBuy: 1     #--DEBUG--
     costSell: 54000
     size: 0.1         # size in gen. stores
-    invWidth: 2       # 2x2 in inventory.
+    invWidth: 1       # 1x2 in inventory.
     invHeight: 2
     battleType: 1     # 1 = firearm
     weight: 8
@@ -1958,8 +1961,8 @@ items:
     snapRange: 4            #
     minRange: 1             #
     dropoff: 10             #
-    fireSound: [125, 126, 127]          #
-    reloadSound: [218, 219]
+    fireSound: [258, 259, 260]          #
+    reloadSound: [261, 262, 263]
     bigSprite: 1032   #inventory sprite
     floorSprite: 1032 #battlescape floor sprite
     handSprite: 1032
@@ -2075,8 +2078,8 @@ items:
     aimRange: 30            #
     snapRange: 14           #
     dropoff: 4              #
-    fireSound: [1619, 1620, 1621]       #
-    reloadSound: [1625]
+    fireSound: [239, 240, 241]       #
+    reloadSound: [242, 243, 244]
     bigSprite: 848    #inventory sprite
     floorSprite: 848  #battlescape floor sprite
     handSprite: 848
@@ -2107,12 +2110,12 @@ items:
       ToStun: 1.2
       ToMana: 1.2
       FixRadius: 2
-    explosionHitSound: [1622, 1623, 1624]
+    explosionHitSound: [662, 663, 664]
     damageType: 3
     clipSize: 6
     battleType: 2
-    invWidth: 1
-    invHeight: 2
+    invWidth: 2
+    invHeight: 1
     recoveryPoints: 1
 
   - type: STR_SKEWER       #Type-71 Skewer
@@ -2146,8 +2149,8 @@ items:
     snapRange: 20           #
     minRange: 3             #
     dropoff: 3              #
-    fireSound: [238]                    #
-    reloadSound: [229]
+    fireSound: [245]                    #
+    reloadSound: [248]
     bigSprite: 1144   #inventory sprite
     floorSprite: 1144 #battlescape floor sprite
     handSprite: 1144
@@ -2160,7 +2163,7 @@ items:
     weight: 5
     bigSprite: 1152
     floorSprite: 1152
-    hitSound: [350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371]
+    hitSound: [657, 658, 659, 660, 661]
     hitAnimation: 26
     bulletSprite: 26
     bulletSpeed: 30
@@ -2175,12 +2178,15 @@ items:
       ToMorale: 1.5
       ToMana: 1.0
     damageType: 1
-    clipSize: 3
+    clipSize: 1
     battleType: 2
     invWidth: 1
-    invHeight: 2
+    invHeight: 3
     armor: 20
     recoveryPoints: 1
+    vaporColorSurface: 8
+    vaporDensitySurface: 3
+    vaporProbabilitySurface: 100
 
   - type: STR_CONCUSSION_RIFLE       #Type-50 Concussion Rifle
     categories: [STR_WEAPONS, STR_FIREARMS, STR_ARTILLERY, STR_COVENANT_EQUIPMENT]
@@ -2211,8 +2217,8 @@ items:
     aimRange: 28            #
     snapRange: 12           #
     dropoff: 4              #
-    fireSound: [215, 216, 217]          #
-    reloadSound: [220, 221, 222]
+    fireSound: [251, 252, 253]          #
+    reloadSound: [254, 255, 256]
     bigSprite: 872    #inventory sprite
     floorSprite: 872  #battlescape floor sprite
     handSprite: 872
@@ -2254,11 +2260,13 @@ items:
     #costBuy: 1      #--DEBUG--
     costSell: 4200
     weight: 4
-    bigSprite: 904
-    floorSprite: 904
+    bigSprite: 896
+    floorSprite: 896
     power: 125
     fuseType: -2
     blastRadius: 2
+    invWidth: 1
+    invHeight: 2
     powerForAnimation: 55
     hitAnimation: 200
     damageAlter:
@@ -2289,6 +2297,8 @@ items:
     blastRadius: 3
     powerForAnimation: 40
     hitAnimation: 210
+    invWidth: 1
+    invHeight: 2
     damageAlter:
       ArmorEffectiveness: 0.6
       ToArmorPre: 0.2
@@ -2361,7 +2371,7 @@ items:
     bigSprite: 1120
     floorSprite: 1120
     handSprite: 1120
-    meleeHitSound: [223, 224, 225, 226, 227, 228]
+    meleeHitSound: [322, 323, 324]
     meleeAnimation: 150
     reloadSound: 229
     compatibleAmmo:
@@ -2462,7 +2472,7 @@ items:
     floorSprite: 800
     handSprite: 800
     bulletSprite: 17
-    fireSound: 238
+    fireSound: 257
     accuracyAimed: 130
     tuAimed: 75
     battleType: 1
@@ -2631,7 +2641,7 @@ extraSprites:
       856: Resources/CovenantEquipment/BigBruteShotGrenadeRack.png
       864: Resources/CovenantEquipment/BigConcussionRifle_noammo.png
       872: Resources/CovenantEquipment/BigConcussionRifle_ammo.png
-      880: Resources/CovenantEquipment/BigConcussionRifleBattery.png
+      880: Resources/CovenantEquipment/BigConcussionRifleAmmo.png
       888: Resources/CovenantEquipment/BigPlasmaGrenade_unprimed.png
       896: Resources/CovenantEquipment/BigPlasmaGrenade_primed.png
       904: Resources/CovenantEquipment/BigSpikeGrenade_unprimed.png
@@ -2758,7 +2768,7 @@ extraSprites:
       856: Resources/CovenantEquipment/FloorBruteShotGrenadeRack.png
       864: Resources/CovenantEquipment/FloorConcussionRifle_noammo.png
       872: Resources/CovenantEquipment/FloorConcussionRifle_ammo.png
-      880: Resources/CovenantEquipment/FloorConcussionRifleBattery.png
+      880: Resources/CovenantEquipment/FloorConcussionRifleAmmo.png
       888: Resources/CovenantEquipment/FloorPlasmaGrenade_unprimed.png
       896: Resources/CovenantEquipment/FloorPlasmaGrenade_primed.png
       904: Resources/CovenantEquipment/FloorSpikeGrenade_unprimed.png
@@ -2870,7 +2880,7 @@ extraSprites:
 #      744: Resources/CovenantEquipment/HandNeedleRifleCanister.png
       752: Resources/CovenantEquipment/HandSpiker_noammo.png
       760: Resources/CovenantEquipment/HandSpiker_ammo.png
-      768: Resources/CovenantEquipment/HandSpikerAmmo.png
+      #768: Resources/CovenantEquipment/HandSpikerAmmo.png
       776: Resources/CovenantEquipment/HandPlasmaPistol_noammo.png
       784: Resources/CovenantEquipment/HandPlasmaPistol_ammo.png
       800: Resources/CovenantEquipment/HandAssaultCannon.png
@@ -2880,10 +2890,10 @@ extraSprites:
       832: Resources/CovenantEquipment/HandFuelRodGun_ammo.png
 #      840: Resources/CovenantEquipment/HandFuelRodGunRack.png
       848: Resources/CovenantEquipment/HandBruteShot.png
-      856: Resources/CovenantEquipment/HandBruteShotGrenadeRack.png
+      #856: Resources/CovenantEquipment/HandBruteShotGrenadeRack.png
       864: Resources/CovenantEquipment/HandConcussionRifle_noammo.png
       872: Resources/CovenantEquipment/HandConcussionRifle_ammo.png
-      880: Resources/CovenantEquipment/HandConcussionRifleBattery.png
+      #880: Resources/CovenantEquipment/HandConcussionRifleAmmo.png
       888: Resources/CovenantEquipment/HandPlasmaGrenade_unprimed.png
       896: Resources/CovenantEquipment/HandPlasmaGrenade_primed.png
       904: Resources/CovenantEquipment/HandSpikeGrenade_unprimed.png
@@ -2897,10 +2907,10 @@ extraSprites:
       992: Resources/CovenantEquipment/HandBeamRifle_ammo.png
       #1000: Resources/CovenantEquipment/HandLongRifle_noammo.png
       #1008: Resources/CovenantEquipment/HandLongRifle_ammo.png
-      1016: Resources/CovenantEquipment/HandBeamRifleBattery.png
+      #1016: Resources/CovenantEquipment/HandBeamRifleBattery.png
       1024: Resources/CovenantEquipment/HandMauler_noammo.png
       1032: Resources/CovenantEquipment/HandMauler_ammo.png
-      1040: Resources/CovenantEquipment/HandMaulerAmmo.png
+      #1040: Resources/CovenantEquipment/HandMaulerAmmo.png
       ##
       1048: Resources/HumanEquipment/HandVK78Commando_noammo.png
       1056: Resources/HumanEquipment/HandVK78Commando_ammo.png
