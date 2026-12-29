@@ -350,8 +350,12 @@ en-US:
   STR_FUEL_ROD_GUN_UFOPEDIA: "A launcher of heavy radioactive projectiles composed of an incendiary gel that explodes violently on contact. Its ability to launch such fuel cartridges in a parabolic trajectory makes it a weapon of care. It is suggested to consider eliminating users of such launchers as a priority."
   STR_ENERGY_SWORD_UFOPEDIA: "This close combat weapon is a symbol of power and status in the Covenant hierarchy. Sangheili users are often the equivalent of lords and knights in medieval Europe. It is a devastating weapon that employs superheated plasma along two thin blades. The curved hilt contains the plasma generator and two magnetic generators. Its battery is consumed with each thrust and can be recharged."
   STR_JACKAL_SHIELD_GAUNTLET_UFOPEDIA: "Employed on the forearm of Jackal soldiers, this shield employs a 'linear energy field' that deflects projectiles and absorbs projectile energy until the energy generator is saturated and collapses. The color of the shield reflects the user's rank."
-  STR_NEEDLE_RIFLE_UFOPEDIA: "A long ranged iteration of the Needler. Sacrifices close range, automatic killing power for accuracy and long ranged support."
+  STR_NEEDLE_RIFLE_UFOPEDIA: "A semi-automatic marksman weapon that fires crystalline needles with great accuracy. Unlike the smaller Needler, it trades volume of fire for range and precision. Kig-Yar and Elites use it to pick off exposed personnel, as its penetration capabilities make it a very dangerous asset."
   STR_PLASMA_GHOST_CANNON_UFOPEDIA: "Class-2s are very powerful automatic energy weapons, designed for combat against infantry at short ranges. They are usually mounted in pairs on Type-32 'Ghost' reconnaissance and support vehicles, although they are not well suited to engage heavy armor."
+
+  STR_BEAM_RIFLE: "Type-50 Beam Rifle"
+  STR_BEAM_RIFLE_BATTERY: "Type-50 Beam Rifle Battery"
+  STR_BEAM_RIFLE_UFOPEDIA: "The Covenant's standard precision weapon, favored by Kig-Yar marksmen and Elite infiltrators. It fires a near-instant particle beam that can kill an unshielded soldier outright at extreme range. Rapid shots overheat it, forcing a pause to vent. The violet trail points straight back to the shooter, but few targets get long to follow it. Under sniper fire, break line of sight first and search second."
   
   STR_MAULER: "Type-52 Mauler Pistol"
   STR_MAULER_AMMO: "Type-52 Mauler Cylinder"
