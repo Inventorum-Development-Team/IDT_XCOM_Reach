@@ -352,6 +352,41 @@ en-US:
   STR_JACKAL_SHIELD_GAUNTLET_UFOPEDIA: "Employed on the forearm of Jackal soldiers, this shield employs a 'linear energy field' that deflects projectiles and absorbs projectile energy until the energy generator is saturated and collapses. The color of the shield reflects the user's rank."
   STR_NEEDLE_RIFLE_UFOPEDIA: "A long ranged iteration of the Needler. Sacrifices close range, automatic killing power for accuracy and long ranged support."
   STR_PLASMA_GHOST_CANNON_UFOPEDIA: "Class-2s are very powerful automatic energy weapons, designed for combat against infantry at short ranges. They are usually mounted in pairs on Type-32 'Ghost' reconnaissance and support vehicles, although they are not well suited to engage heavy armor."
+  
+  STR_MAULER: "Type-52 Mauler Pistol"
+  STR_MAULER_AMMO: "Type-52 Mauler Cylinder"
+  STR_MAULER_UFOPEDIA: "A compact Brute sidearm that works as a handheld scattergun, firing a dense spread of metal fragments. Veterans of boarding actions and colony fighting know it well: harmless at range, devastating within arm's reach. Brutes often carry it as a backup and pair it with a blade or bare fists. Its recoil is severe enough to injure an unaugmented human wrist, so ONI advises against field use by regular personnel."
+
+  STR_SPIKER: "Type-25 Spiker"
+  STR_SPIKER_AMMO: "Type-25 Spiker Magazine"
+  STR_SPIKER_UFOPEDIA: "The standard Brute automatic weapon. It drives heated metal spikes at high velocity, punching through light armor and leaving wounds that are difficult to treat. It loses accuracy quickly with distance, but in close and medium quarters it is brutally effective. The twin blades under the barrels are no ornament, as those are employed in brutal CQB. Build quality varies between captured units, consistent with manufacture by individual packs."
+
+  STR_BRUTE_SHOT: "Type-25 Brute Shot GL"
+  STR_BRUTE_SHOT_GRENADE_RACK: "Type-25 Brute Shot Belt"
+  STR_BRUTE_SHOT_UFOPEDIA: "A belt-fed grenade launcher that Brutes handle like a rifle. Its rounds detonate on impact, and the blast can flip light vehicles and scatter entire fireteams. The heavy blade mounted on the stock turns it into a fearsome melee weapon once ammunition runs out, or sooner if its wielder loses patience. Recovered belts remain unstable and must be handled by EOD teams only."
+
+  STR_SKEWER: "Type-1 Skewer"
+  STR_SKEWER_SPIKE: "Skewer Solid Rod"
+  STR_SKEWER_UFOPEDIA: "A massive anti-materiel weapon reserved for veteran Brutes, firing a single solid rod with enough force to cripple armored vehicles or kill a Spartan through full shielding. Sightings are rare and often reported only by the survivors of destroyed armor columns. Reloading is slow and leaves the gunner exposed, which remains the best window to engage. ONI is still studying how its launch system achieves such velocity."
+
+  STR_CONCUSSION_RIFLE: "Type-50 Concussion Rifle"
+  STR_CONCUSSION_RIFLE_BATTERY: "Type-50 Concussion Rifle Battery"
+  STR_CONCUSSION_RIFLE_UFOPEDIA: "A heavy energy weapon that fires bursts of explosive plasma bolts, effective at medium range. Each bolt detonates on impact with enough force to throw infantry off their feet and damage light vehicles. It is usually carried by high-ranking Elites, who use it to break defensive positions before closing in. Troops under fire from one are advised to disperse and never cluster behind the same cover."
+
+  STR_GRAVITY_HAMMER: "Type-2 Gravity Hammer"
+  STR_GRAVITY_HAMMER_BATTERY: "Type-2 Gravity Battery"
+  STR_SMASH: "Smash"
+  STR_GRAVITY_HAMMER_UFOPEDIA: "The signature weapon of Brute leaders. A gravity drive in the head releases a shockwave on impact, crushing armor and hurling bodies aside, while the blade on the reverse finishes whatever remains. It is as much a badge of rank as a weapon. A Brute carrying one should be engaged from a distance with every available gun."
+
+  STR_SPIKE_GRENADE: "Type-2 Antipersonnel Spike Grenade"
+  STR_SPIKE_GRENADE_UFOPEDIA: "Known to troops as the spike grenade. This Brute explosive sticks to surfaces and soft targets alike, then bursts into a cone of superheated spikes. The charge itself is modest; the fragments do the killing. Anyone caught by one that has already stuck has very little hope, and those nearby have only seconds to get clear."
+
+  STR_INCENDIARY_GRENADE: "Type-3 A/A Incendiary Grenade"
+  STR_INCENDIARY_GRENADE_UFOPEDIA: "The Type-3 Antipersonnel/Antimateriel Incendiary Grenade, better known as the firebomb. It releases a chemical compound that ignites on contact with air and clings to whatever it touches, burning at extreme temperatures much like thermite. Effective radius is approximately 5 meters. Water and smothering are of little use: leave the area."
+
+  STR_ASSAULT_CANNON: "Assault Cannon"
+  STR_ASSAULT_CANNON_UFOPEDIA: "The arm-mounted heavy weapon of the Mgalekgolo. A scaled-up relative of the Fuel Rod Gun, it is integrated directly into the armor and draws from an internal supply, with no visible reload. It fires a powerful incendiary gel charge that burns through armor and cover with ease. Hunters fight in bonded pairs, so where you find one cannon, expect a second."
+  
   STR_SPRINT_ITEM: "Sprint"
   STR_CAMO_ITEM: "Active Camouflage"
   STR_DROP_SHIELD_ITEM: "Drop Shield"
