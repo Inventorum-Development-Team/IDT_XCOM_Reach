@@ -72,12 +72,12 @@ extraSounds:
       166: Resources/Sounds/WeaponSounds/UNSC/commando_fire2.wav
       167: Resources/Sounds/WeaponSounds/UNSC/commando_fire3.wav
       168: Resources/Sounds/WeaponSounds/UNSC/commando_reload.wav
-#      169: Resources/Sounds/WeaponSounds/UNSC/model1887reload.wav
-#      170: Resources/Sounds/WeaponSounds/UNSC/model1887shoot.wav
-#      171: Resources/Sounds/WeaponSounds/UNSC/mp5reload.wav
-#      172: Resources/Sounds/WeaponSounds/UNSC/mp5shoot.wav
-#      173: Resources/Sounds/WeaponSounds/UNSC/mp5shoots.wav
-#      174: Resources/Sounds/WeaponSounds/UNSC/mp7reload.wav
+      169: Resources/Sounds/WeaponSounds/UNSC/grenade_launcher_fire1.wav
+      170: Resources/Sounds/WeaponSounds/UNSC/grenade_launcher_fire2.wav
+      171: Resources/Sounds/WeaponSounds/UNSC/grenade_launcher_fire3.wav
+      172: Resources/Sounds/WeaponSounds/UNSC/grenade_launcher_reload_full1.wav
+      173: Resources/Sounds/WeaponSounds/UNSC/grenade_launcher_reload_full2.wav
+      174: Resources/Sounds/WeaponSounds/UNSC/grenade_launcher_reload_full3.wav
 #      175: Resources/Sounds/WeaponSounds/UNSC/mp7shoot.wav
 #      176: Resources/Sounds/WeaponSounds/UNSC/mp7shoots.wav
 #      177: Resources/Sounds/WeaponSounds/UNSC/mp9reload.wav
@@ -143,14 +143,31 @@ extraSounds:
       236: Resources/Sounds/WeaponSounds/Covenant/plas_rif_fire_reach2.wav
       237: Resources/Sounds/WeaponSounds/Covenant/plas_rif_fire_reach3.wav
       238: Resources/Sounds/WeaponSounds/Covenant/fuelrodgun_fire.wav
-#     239: Resources/Sounds/WeaponSounds/Covenant/usp45shoots.wav
- #     240: Resources/Sounds/WeaponSounds/Covenant/xm25reload.wav
-#      241: Resources/Sounds/WeaponSounds/Covenant/xm25shoot.wav
-#      242: Resources/Sounds/WeaponSounds/Covenant/ak74reload.wav
-#      243: Resources/Sounds/WeaponSounds/Covenant/ak74shot.wav
-#      244: Resources/Sounds/WeaponSounds/Covenant/akmshoot.wav
-#      245: Resources/Sounds/WeaponSounds/Covenant/an94reload.wav
-#      246: Resources/Sounds/WeaponSounds/Covenant/an94shoot.wav
+      239: Resources/Sounds/WeaponSounds/Covenant/fp_brute_fire_new2_1.wav
+      240: Resources/Sounds/WeaponSounds/Covenant/fp_brute_fire_new2_2.wav
+      241: Resources/Sounds/WeaponSounds/Covenant/fp_brute_fire_new2_3.wav
+      242: Resources/Sounds/WeaponSounds/Covenant/fp_brute_shot_reload1.wav
+      243: Resources/Sounds/WeaponSounds/Covenant/fp_brute_shot_reload2.wav
+      244: Resources/Sounds/WeaponSounds/Covenant/fp_brute_shot_reload3.wav
+      245: Resources/Sounds/WeaponSounds/Covenant/spike_rifle1.wav
+      246: Resources/Sounds/WeaponSounds/Covenant/spike_rifle2.wav
+      247: Resources/Sounds/WeaponSounds/Covenant/spike_rifle3.wav
+      248: Resources/Sounds/WeaponSounds/Covenant/spike_reload_full1.wav
+      249: Resources/Sounds/WeaponSounds/Covenant/spike_reload_full2.wav
+      250: Resources/Sounds/WeaponSounds/Covenant/spike_reload_full3.wav
+      251: Resources/Sounds/WeaponSounds/Covenant/concussion_firing01.wav
+      252: Resources/Sounds/WeaponSounds/Covenant/concussion_firing02.wav
+      253: Resources/Sounds/WeaponSounds/Covenant/concussion_firing03.wav
+      254: Resources/Sounds/WeaponSounds/Covenant/fp_concussion_reload01.wav
+      255: Resources/Sounds/WeaponSounds/Covenant/fp_concussion_reload02.wav
+      256: Resources/Sounds/WeaponSounds/Covenant/fp_concussion_reload03.wav
+      257: Resources/Sounds/WeaponSounds/Covenant/hunter_cannon.wav
+      258: Resources/Sounds/WeaponSounds/Covenant/excavator1.wav
+      259: Resources/Sounds/WeaponSounds/Covenant/excavator2.wav
+      260: Resources/Sounds/WeaponSounds/Covenant/excavator3.wav
+      261: Resources/Sounds/WeaponSounds/Covenant/excavator_reload1.wav
+      262: Resources/Sounds/WeaponSounds/Covenant/excavator_reload2.wav
+      263: Resources/Sounds/WeaponSounds/Covenant/excavator_reload3.wav
 
       301: Resources/Sounds/WeaponSounds/Melee/ar_melee_1a.wav
       302: Resources/Sounds/WeaponSounds/Melee/ar_melee_1b.wav
@@ -173,6 +190,9 @@ extraSounds:
       319: Resources/Sounds/WeaponSounds/Melee/melee_arm_shwoosh1.wav
       320: Resources/Sounds/WeaponSounds/Melee/melee_arm_shwoosh2.wav
       321: Resources/Sounds/WeaponSounds/Melee/melee_arm_shwoosh3.wav
+      322: Resources/Sounds/WeaponSounds/Melee/hammer_clang1.wav
+      323: Resources/Sounds/WeaponSounds/Melee/hammer_clang2.wav
+      324: Resources/Sounds/WeaponSounds/Melee/hammer_clang3.wav
 
       350: Resources/Sounds/WeaponHits/bullet_impact_dirt1.wav
       351: Resources/Sounds/WeaponHits/bullet_impact_dirt2.wav
@@ -241,6 +261,17 @@ extraSounds:
       651: Resources/Sounds/WeaponHits/n_rifle_bolt_attach4.wav
       652: Resources/Sounds/WeaponHits/n_rifle_bolt_attach5.wav
       653: Resources/Sounds/WeaponHits/n_rifle_bolt_attach6.wav
+      654: Resources/Sounds/WeaponHits/brute_round_expl2.wav
+      655: Resources/Sounds/WeaponHits/brute_round_expl3.wav
+      656: Resources/Sounds/WeaponHits/brute_round_expl4.wav
+      657: Resources/Sounds/WeaponHits/spike_impact1.wav
+      658: Resources/Sounds/WeaponHits/spike_impact2.wav
+      659: Resources/Sounds/WeaponHits/spike_impact3.wav
+      660: Resources/Sounds/WeaponHits/spike_impact4.wav
+      661: Resources/Sounds/WeaponHits/spike_impact5.wav
+      662: Resources/Sounds/WeaponHits/grenade_launcher_expl1.wav
+      663: Resources/Sounds/WeaponHits/grenade_launcher_expl2.wav
+      664: Resources/Sounds/WeaponHits/grenade_launcher_expl3.wav
 ############################
 ############################
       1500: Resources/Sounds/UnitSounds/Sangheili/aggroSound/aggro1.wav
@@ -367,6 +398,49 @@ extraSounds:
       1605: Resources/Sounds/UnitSounds/Unggoy/panicSound/panic7.wav
       1606: Resources/Sounds/UnitSounds/Unggoy/panicSound/panic8.wav
       1607: Resources/Sounds/UnitSounds/Unggoy/panicSound/panic9.wav
+############################
+############################
+############################
+      1800: Resources/Sounds/UnitSounds/Jiralhanae/aggroSound/aggro1.wav
+      1801: Resources/Sounds/UnitSounds/Jiralhanae/aggroSound/aggro2.wav
+      1802: Resources/Sounds/UnitSounds/Jiralhanae/aggroSound/aggro3.wav
+      1803: Resources/Sounds/UnitSounds/Jiralhanae/aggroSound/aggro4.wav
+      1804: Resources/Sounds/UnitSounds/Jiralhanae/aggroSound/aggro5.wav
+      1805: Resources/Sounds/UnitSounds/Jiralhanae/aggroSound/aggro6.wav
+      1806: Resources/Sounds/UnitSounds/Jiralhanae/aggroSound/aggro7.wav
+#      1807: Resources/Sounds/UnitSounds/Jiralhanae/aggroSound/aggro8.wav
+#      1808: Resources/Sounds/UnitSounds/Jiralhanae/aggroSound/aggro9.wav
+############################
+      1809: Resources/Sounds/UnitSounds/Jiralhanae/berserkSound/berserk1.wav
+      1810: Resources/Sounds/UnitSounds/Jiralhanae/berserkSound/berserk2.wav
+      1811: Resources/Sounds/UnitSounds/Jiralhanae/berserkSound/berserk3.wav
+      1812: Resources/Sounds/UnitSounds/Jiralhanae/berserkSound/berserk4.wav
+      1813: Resources/Sounds/UnitSounds/Jiralhanae/berserkSound/berserk5.wav
+      1814: Resources/Sounds/UnitSounds/Jiralhanae/berserkSound/berserk6.wav
+      1815: Resources/Sounds/UnitSounds/Jiralhanae/berserkSound/berserk7.wav
+#      1816: Resources/Sounds/UnitSounds/Jiralhanae/berserkSound/berserk8.wav
+#      1817: Resources/Sounds/UnitSounds/Jiralhanae/berserkSound/berserk9.wav
+
+############################
+      1818: Resources/Sounds/UnitSounds/Jiralhanae/deathSound/death1.wav
+      1819: Resources/Sounds/UnitSounds/Jiralhanae/deathSound/death2.wav
+      1820: Resources/Sounds/UnitSounds/Jiralhanae/deathSound/death3.wav
+      1821: Resources/Sounds/UnitSounds/Jiralhanae/deathSound/death4.wav
+      1822: Resources/Sounds/UnitSounds/Jiralhanae/deathSound/death5.wav
+      1823: Resources/Sounds/UnitSounds/Jiralhanae/deathSound/death6.wav
+      1824: Resources/Sounds/UnitSounds/Jiralhanae/deathSound/death7.wav
+      1825: Resources/Sounds/UnitSounds/Jiralhanae/deathSound/death8.wav
+#      1826: Resources/Sounds/UnitSounds/Jiralhanae/deathSound/death9.wav
+############################
+      1827: Resources/Sounds/UnitSounds/Jiralhanae/panicSound/panic1.wav
+      1828: Resources/Sounds/UnitSounds/Jiralhanae/panicSound/panic2.wav
+      1829: Resources/Sounds/UnitSounds/Jiralhanae/panicSound/panic3.wav
+      1830: Resources/Sounds/UnitSounds/Jiralhanae/panicSound/panic4.wav
+#      1831: Resources/Sounds/UnitSounds/Jiralhanae/panicSound/panic5.wav
+#      1832: Resources/Sounds/UnitSounds/Jiralhanae/panicSound/panic6.wav
+#      1833: Resources/Sounds/UnitSounds/Jiralhanae/panicSound/panic7.wav
+#      1834: Resources/Sounds/UnitSounds/Jiralhanae/panicSound/panic8.wav
+#      1835: Resources/Sounds/UnitSounds/Jiralhanae/panicSound/panic9.wav
 ############################
       1608: Resources/Sounds/WeaponSounds/UNSC/m41_fire1.wav
       1609: Resources/Sounds/WeaponSounds/UNSC/m41_fire2.wav

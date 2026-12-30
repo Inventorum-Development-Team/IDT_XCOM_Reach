@@ -169,6 +169,35 @@ ufos:
         - name: CBASE_GRAVLIFT
           width: 20
           length: 20
+
+  - type: STR_BATTLESHIP # This is to prevent a crash when the Covenant generates a Base Defense mission
+    modSprite: BattleCruiser_Interwin
+    size: STR_LARGE
+    damageMax: 1500
+    shieldCapacity: 800
+    shieldRecharge: 50
+    shieldBleedThrough: 100
+    speedMax: 250
+    power: 250
+    range: 45
+    score: 5000
+    reload: 30
+    breakOffTime: 80
+    huntBehavior: 0
+    battlescapeTerrainData:
+      name: CBASE_GRAVLIFT
+      mapDataSets:
+        - BLANKS
+        - COVENANT_BASE
+        - COVENANT_WALL02
+        - COVENANT_PODS
+        - COVENANT_HOLOGRAMS
+        - COVENANT_XOPS_ITEMS2
+        - COVENANT_SHIP_PURPLE
+      mapBlocks:
+        - name: CBASE_GRAVLIFT
+          width: 20
+          length: 20          
   - type: STR_CAS_CLASS_ASSAULT_CARRIER
     modSprite: AssaultCarrier_Interwin
     size: STR_VERY_LARGE

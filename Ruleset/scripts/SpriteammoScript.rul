@@ -188,6 +188,42 @@ items:
     tags:
       AmmoNo: 1
 
+  - type: STR_BEAM_RIFLE # ignoreDuplicate
+    tags:
+      AmmoReSprite: 3
+  - type: STR_BEAM_RIFLE_BATTERY # ignoreDuplicate
+    tags:
+      AmmoNo: 1
+  - type: STR_SPIKER # ignoreDuplicate
+    tags:
+      AmmoReSprite: 3
+  - type: STR_SPIKER_MAG # ignoreDuplicate
+    tags:
+      AmmoNo: 1
+  - type: STR_MAULER # ignoreDuplicate
+    tags:
+      AmmoReSprite: 3
+  - type: STR_MAULER_MAG # ignoreDuplicate
+    tags:
+      AmmoNo: 1
+  - type: STR_SKEWER # ignoreDuplicate
+    tags:
+      AmmoReSprite: 3
+  - type: STR_SKEWER_SPIKE # ignoreDuplicate
+    tags:
+      AmmoNo: 1
+  - type: STR_CONCUSSION_RIFLE # ignoreDuplicate
+    tags:
+      AmmoReSprite: 3
+  - type: STR_CONCUSSION_RIFLE_BATTERY # ignoreDuplicate
+    tags:
+      AmmoNo: 1
+  - type: STR_GRAVITY_HAMMER # ignoreDuplicate
+    tags:
+      AmmoReSprite: 3
+  - type: STR_GRAVITY_HAMMER_BATTERY # ignoreDuplicate
+    tags:
+      AmmoNo: 1
 
 extended:
   tags:

@@ -198,7 +198,8 @@ alienMissions:
       0:
         STR_SANGHEILI_LANCE: 10
         STR_STANDARD_LANCE: 40
-        STR_UNGGOY_LANCE: 40
+        STR_UNGGOY_LANCE: 20
+        STR_JIRALHANAE_LANCE: 20
     waves:
       - ufo: STR_CPV_CLASS_HEAVY_DESTROYER
         count: 1
@@ -235,9 +236,10 @@ alienMissions:
     spawnZone: 3 #Mission zone for terror missions
     raceWeights:
       0:
-        STR_SANGHEILI_LANCE: 10
-        STR_STANDARD_LANCE: 40
-        STR_UNGGOY_LANCE: 40
+        STR_JIRALHANAE_WARPARTY: 10
+        STR_JIRALHANAE_PACK: 30
+        STR_STANDARD_LANCE: 30
+        STR_UNGGOY_LANCE: 30
     waves: 
       - ufo: STR_SPIRIT_DROPSHIP
         count: 1
@@ -316,8 +318,9 @@ alienMissions:
     spawnUfo: STR_SPIRIT_DROPSHIP # Spawned for the final retaliation run
     raceWeights:
       0:
-        STR_SANGHEILI_LANCE: 60
+        STR_SANGHEILI_LANCE: 30
         STR_STANDARD_LANCE: 40
+        STR_JIRALHANAE_LANCE: 30
     waves:
       - ufo: STR_SPIRIT_DROPSHIP
         count: 1
