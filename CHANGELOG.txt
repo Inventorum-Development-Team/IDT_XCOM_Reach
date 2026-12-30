@@ -1,18 +1,29 @@
-X-December-2026: v2.0
+30-December-2026: v2.0
 Changes made:
 * Added custom desaturated palettes, by efrenespartano
 * Added new Geoscape background, by efrenespartano
 * Added new Geoscape textures, by efrenespartano
-* Added Covenant units, by efrenespartano
+* Added Covenant units, by efrenespartano;
 - Huragok/Engineer
 - Yanme'e/Drone (Minor, Major, Ultra, Captain, Hiveguard)
 - Mgalekgolo/Hunter
+* Added Covenant weapons, by efrenespartano;
+  - Type-25 Spike Rifle
+  - Type-50 Concussion Rifle
+  - Type-50 Beam Rifle
+  - Type-25 Brute Shot GL
+  - Type-1 Skewer
+  - Type-2 Gravity Hammer
+  - Type-2 Incendiary Grenade
+  - Type-3 Spike Grenade
 * Added custom flying script to Engineers and Drones, by Filip-H
 * Added avatars, heads and hands; body sprites by The Xcom Files team, code by efrenespartano and b1ackwolf
 * Added HQ Sounds by Daedalus and Hellrazor
 * Rearranged initial crafts, Falcon is first, Paris-class Heavy Frigate is second 
 * Reskin to classic URBAN tileset into a more sci-fi style, by efrenespartano
 * Smoother Covenant ship interior, by efrenespartano
+* Slightly buffed UNSC unit Reaction stats and armor values (+5 to each armor side)
+* Slightly nerfed Covenant weapon accuracy values
 
 2-November-2026: v1.4
 Changes made:
