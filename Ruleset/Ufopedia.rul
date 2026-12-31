@@ -59,7 +59,7 @@ ufopaedia:
   - id: STR_JIRALHANAE_REPORT
     type_id: 7
     section: STR_UNIT_REPORTS
-    image_id: GRUNT_JIRALHANAE_REPORT_IMAGE
+    image_id: JIRALHANAE_MINOR_REPORT_IMAGE
     text: STR_JIRALHANAE_REPORT_UFOPEDIA
     text_width: 150
 
@@ -324,6 +324,46 @@ ufopaedia:
     type_id: 4
     section: STR_WEAPONS_AND_EQUIPMENT
     text: STR_GRENADE_UFOPEDIA
+  - id: STR_M73_LMG
+    type_id: 4
+    section: STR_WEAPONS_AND_EQUIPMENT
+    text: STR_M73_LMG_UFOPEDIA
+  - id: STR_CQS48_BULLDOG
+    type_id: 4
+    section: STR_WEAPONS_AND_EQUIPMENT
+    text: STR_CQS48_BULLDOG_UFOPEDIA
+  - id: STR_M7057_FLAMETHROWER
+    type_id: 4
+    section: STR_WEAPONS_AND_EQUIPMENT
+    text: STR_M7057_FLAMETHROWER_UFOPEDIA
+  - id: STR_FLASHBANG_GRENADE
+    type_id: 4
+    section: STR_WEAPONS_AND_EQUIPMENT
+    text: STR_FLASHBANG_GRENADE_UFOPEDIA
+  - id: STR_MACHETE
+    type_id: 4
+    section: STR_WEAPONS_AND_EQUIPMENT
+    text: STR_MACHETE_UFOPEDIA
+  - id: STR_BIOFOAM_CANISTER
+    type_id: 4
+    section: STR_WEAPONS_AND_EQUIPMENT
+    text: STR_BIOFOAM_CANISTER_UFOPEDIA
+  - id: STR_M73_DRUM
+    type_id: 4
+    section: STR_NOT_AVAILABLE
+  - id: STR_CQS48_DRUM
+    type_id: 4
+    section: STR_NOT_AVAILABLE
+  - id: STR_CQS48_LL_DRUM
+    type_id: 4
+    section: STR_NOT_AVAILABLE
+  - id: STR_M7057_FUEL_TANK
+    type_id: 4
+    section: STR_NOT_AVAILABLE
+  - id: STR_M319_STUN_GRENADE
+    type_id: 4
+    section: STR_NOT_AVAILABLE
+
 ####################
 ##### SHIPS #######
 ##################

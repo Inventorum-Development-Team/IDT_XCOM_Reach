@@ -115,6 +115,34 @@ items:
       time: 10
     attraction: 6
     experienceTrainingMode: 19
+  - type: STR_BIOFOAM_CANISTER
+    categories: [STR_MEDICAL, STR_GADGETS, STR_UNSC_EQUIPMENT]
+    size: 0.1
+    costBuy: 600
+    costSell: 279
+    weight: 3
+    bigSprite: 600
+    floorSprite: 600
+    handSprite: 600
+    battleType: 6
+    invWidth: 1
+    invHeight: 2
+    painKiller: 3
+    heal: 6
+    stimulant: 0
+    woundRecovery: 5
+    healthRecovery: 1
+    stunRecovery: 0
+    energyRecovery: 0
+    tuUse: 10
+    flatRate: true
+    isConsumable: true
+    medikitTargetSelf: true
+    medikitType: 1
+    costUse:
+      time: 10
+    attraction: 6
+    experienceTrainingMode: 19
 
   - type: STR_MA5B
     categories: [STR_WEAPONS, STR_FIREARMS, STR_ASSAULT_RIFLES, STR_UNSC_EQUIPMENT, STR_UNSC_MARINE_EQUIPMENT]
@@ -932,6 +960,90 @@ items:
     clipSize: 6
     battleType: 2
     armor: 12
+  - type: STR_CQS48_BULLDOG
+    categories: [STR_WEAPONS, STR_FIREARMS, STR_SHOTGUNS, STR_UNSC_EQUIPMENT]
+    size: 0.2
+    bigSprite: 1192
+    floorSprite: 1192
+    handSprite: 1192
+    costBuy: 1500
+    costSell: 1125
+    weight: 6
+    fireSound: [128, 129, 130]
+    reloadSound: [131]
+    compatibleAmmo:
+      - STR_CQS48_DRUM
+      - STR_CQS48_LL_DRUM
+    accuracySnap: 32
+    accuracyAimed: 45
+    tuSnap: 7
+    tuAimed: 11
+    tuLoad: 8
+    battleType: 1
+    twoHanded: true
+    invWidth: 1
+    invHeight: 3
+    maxRange: 12
+    aimRange: 5
+    snapRange: 5
+    minRange: 1
+    dropoff: 8
+  - type: STR_CQS48_DRUM
+    categories: [STR_WEAPONS, STR_FIREARMS, STR_SHOTGUNS, STR_MAGAZINES, STR_UNSC_EQUIPMENT]
+    size: 0.1
+    bigSprite: 1200
+    floorSprite: 1200
+    costBuy: 70
+    costSell: 52
+    weight: 1
+    hitSound: [350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371]
+    hitAnimation: 26
+    bulletSprite: 11
+    bulletSpeed: 20
+    damageType: 1
+    battleType: 2
+    armor: 12
+    power: 17
+    damageAlter:
+      RandomType: 3
+      ArmorEffectiveness: 1.0
+      ToArmorPre: 0.3
+      ToWound: 1.8
+      ToHealth: 1.3
+      ToMana: 1.5
+    shotgunBehavior: 1
+    shotgunSpread: 20
+    shotgunPellets: 9
+    clipSize: 7
+  - type: STR_CQS48_LL_DRUM
+    categories: [STR_WEAPONS, STR_FIREARMS, STR_SHOTGUNS, STR_MAGAZINES, STR_UNSC_EQUIPMENT]
+    size: 0.1
+    bigSprite: 1208
+    floorSprite: 1208
+    costBuy: 90
+    costSell: 67
+    weight: 1
+    hitSound: [350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371]
+    hitAnimation: 26
+    bulletSprite: 11
+    bulletSpeed: 20
+    damageType: 1
+    battleType: 2
+    armor: 12
+    power: 18
+    damageAlter:
+      RandomType: 3
+      ArmorEffectiveness: 0.3
+      ToArmorPre: 0.0
+      ToArmor: 0.0
+      ToWound: 0.1
+      ToHealth: 0.25
+      ToStun: 2.0
+      ToMorale: 2.5
+    shotgunBehavior: 1
+    shotgunSpread: 20
+    shotgunPellets: 6
+    clipSize: 7
 
   - type: STR_M41 #SPNKR
     categories: [STR_WEAPONS, STR_ARTILLERY, STR_UNSC_EQUIPMENT]
@@ -1012,6 +1124,7 @@ items:
     reloadSound: [1625]
     compatibleAmmo:
       - STR_M319_GRENADE
+      - STR_M319_STUN_GRENADE
     accuracySnap: 65
     accuracyAimed: 55
     confSnap:
@@ -1067,6 +1180,32 @@ items:
     damageType: 3
     battleType: 2
     clipSize: 1
+  - type: STR_M319_STUN_GRENADE
+    categories: [STR_WEAPONS, STR_MAGAZINES, STR_GRENADES, STR_ARTILLERY, STR_UNSC_EQUIPMENT]
+    size: 0.1
+    bigSprite: 544
+    floorSprite: 544
+    costBuy: 450
+    costSell: 337
+    weight: 3
+    power: 70
+    blastRadius: 3
+    powerForAnimation: 60
+    hitAnimation: 200
+    bulletSprite: 0
+    explosionHitSound: [1622, 1623, 1624]
+    damageAlter:
+      ArmorEffectiveness: 0.2
+      ToArmorPre: 0.0
+      ToArmor: 0.0
+      ToTile: 0.0
+      ToWound: 0.0
+      ToHealth: 0.15
+      ToStun: 2.0
+      ToMorale: 3.0
+    damageType: 3
+    battleType: 2
+    clipSize: 1
 
   - type: STR_M247H_MG
     categories: [STR_WEAPONS, STR_FIREARMS, STR_LMGS, STR_UNSC_EQUIPMENT, STR_GADGETS]
@@ -1116,6 +1255,134 @@ items:
       ToMana: 0.6
     damageType: 1
     clipSize: 200
+  - type: STR_M73_LMG
+    categories: [STR_WEAPONS, STR_FIREARMS, STR_LMGS, STR_UNSC_EQUIPMENT, STR_UNSC_MARINE_EQUIPMENT]
+    size: 0.2
+    bigSprite: 1168
+    floorSprite: 1168
+    handSprite: 1168
+    costBuy: 3200
+    costSell: 2400
+    weight: 6
+    fireSound: [1626, 1627, 1628]
+    reloadSound: [135, 136, 137]
+    compatibleAmmo:
+      - STR_M73_DRUM
+    confAuto:
+      shots: 15
+      name: STR_FULL_AUTO
+      shortName: STR_FULL_AUTO
+      followProjectiles: false
+    confSnap:
+      shots: 8
+      name: STR_SHORT_BURST
+      shortName: STR_BURST
+      followProjectiles: false
+    accuracyAuto: 40
+    accuracySnap: 55
+    tuAuto: 25
+    tuSnap: 24
+    battleType: 1
+    twoHanded: true
+    invWidth: 2
+    invHeight: 3
+    maxRange: 200
+    snapRange: 22
+    autoRange: 18
+    minRange: 2
+    dropoff: 3
+  - type: STR_M73_DRUM
+    categories: [STR_WEAPONS, STR_FIREARMS, STR_LMGS, STR_MAGAZINES, STR_UNSC_EQUIPMENT, STR_UNSC_MARINE_EQUIPMENT]
+    size: 0.1
+    bigSprite: 1176
+    floorSprite: 1176
+    costBuy: 160
+    costSell: 120
+    weight: 3
+    hitSound: [350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371]
+    hitAnimation: 26
+    bulletSprite: 12
+    bulletSpeed: 20
+    damageType: 1
+    battleType: 2
+    armor: 12
+    power: 54
+    damageAlter:
+      RandomType: 3
+      ArmorEffectiveness: 0.7
+      ToArmorPre: 0.3
+      ToWound: 1.2
+      ToHealth: 1.2
+      ToMana: 0.5
+    clipSize: 100
+  - type: STR_M7057_FLAMETHROWER
+    categories: [STR_WEAPONS, STR_ARTILLERY, STR_UNSC_EQUIPMENT]
+    size: 0.2
+    bigSprite: 552
+    floorSprite: 552
+    handSprite: 552
+    costBuy: 11000
+    costSell: 8250
+    weight: 52
+    fireSound: [1619, 1620, 1621]
+    reloadSound: [1625]
+    compatibleAmmo:
+      - STR_M7057_FUEL_TANK
+    confAuto:
+      shots: 4
+      name: STR_FULL_AUTO
+      shortName: STR_FULL_AUTO
+      followProjectiles: false
+    confSnap:
+      shots: 2
+      name: STR_SHORT_BURST
+      shortName: STR_BURST
+      followProjectiles: false
+    accuracyAuto: 35
+    accuracySnap: 50
+    tuAuto: 40
+    tuSnap: 20
+    battleType: 1
+    twoHanded: true
+    invWidth: 2
+    invHeight: 3
+    maxRange: 10
+    aimRange: 8
+    snapRange: 8
+    autoRange: 6
+    minRange: 1
+    dropoff: 5
+  - type: STR_M7057_FUEL_TANK
+    categories: [STR_WEAPONS, STR_MAGAZINES, STR_ARTILLERY, STR_UNSC_EQUIPMENT]
+    size: 0.1
+    bigSprite: 560
+    floorSprite: 560
+    costBuy: 400
+    costSell: 300
+    weight: 8
+    invWidth: 1
+    invHeight: 2
+    power: 60
+    blastRadius: 1
+    powerForAnimation: 40
+    hitAnimation: 210
+    bulletSprite: 2
+    bulletSpeed: 8
+    damageType: 2
+    damageAlter:
+      ArmorEffectiveness: 0.6
+      ToArmorPre: 0.2
+      RadiusReduction: 20
+      ToTile: 0.50
+      ToWound: 1.6
+      ToHealth: 1.3
+      ToMorale: 2.0
+      FixRadius: 1
+    vaporColorSurface: 5
+    vaporDensitySurface: 4
+    vaporProbabilitySurface: 100
+    clipSize: 20
+    battleType: 2
 
   - type: STR_HMG38_MONITOR_RIFLE
     categories: [STR_WEAPONS, STR_FIREARMS, STR_LMGS, STR_INSURGENT_EQUIPMENT, STR_GADGETS]
@@ -1283,6 +1550,62 @@ items:
     vaporColorSurface: 10
     vaporDensitySurface: 3
     vaporProbabilitySurface: 100
+  - type: STR_FLASHBANG_GRENADE
+    categories: [STR_WEAPONS, STR_GADGETS, STR_GRENADES, STR_UNSC_EQUIPMENT]
+    size: 0.1
+    costBuy: 250
+    costSell: 187
+    weight: 2
+    bigSprite: 576
+    floorSprite: 576
+    handSprite: 576
+    power: 60
+    fuseType: -2
+    blastRadius: 3
+    powerForAnimation: 60
+    hitAnimation: 200
+    damageAlter:
+      ArmorEffectiveness: 0.2
+      ToArmorPre: 0.0
+      ToArmor: 0.0
+      ToTile: 0.0
+      ToWound: 0.0
+      ToHealth: 0.15
+      ToStun: 2.0
+      ToMorale: 3.0
+    damageType: 3
+    battleType: 4
+  - type: STR_MACHETE
+    categories: [STR_WEAPONS, STR_MELEE, STR_UNSC_EQUIPMENT]
+    size: 0.2
+    bigSprite: 584
+    floorSprite: 584
+    handSprite: 584
+    costBuy: 200
+    costSell: 150
+    weight: 3
+    meleeHitSound: [319, 320, 321]
+    meleeAnimation: 160
+    accuracyMelee: 100
+    tuMelee: 12
+    confMelee:
+      name: STR_CUT
+    power: 40
+    damageBonus:
+      strength: 0.8
+    damageType: 7
+    damageAlter:
+      RandomType: 1
+      ArmorEffectiveness: 1.2
+      ToArmor: 0.2
+      ToWound: 2.0
+      ToHealth: 1.1
+      ToStun: 0.0
+    battleType: 3
+    twoHanded: false
+    invWidth: 1
+    invHeight: 3
+
   - type: STR_SMOKE_GRENADE
     categories: [STR_WEAPONS, STR_GADGETS, STR_GRENADES, STR_UNSC_EQUIPMENT]
     size: 0.1
@@ -2604,16 +2927,16 @@ extraSprites:
       520: Resources/HumanEquipment/BigM319GrenadeLauncher.png
       528: Resources/HumanEquipment/Big40mmGrenade.png
       536: Resources/HumanEquipment/BigM6SpartanLaser.png
-#      544: Resources/HumanEquipment/BigM6SpartanLaserBattery.png
-#      552: Resources/HumanEquipment/BigM7057Flamethrower.png
-#      560: Resources/HumanEquipment/BigM7057FlamethrowerFuelTank.png
+      544: Resources/HumanEquipment/Big40mmStunGrenade.png
+      552: Resources/HumanEquipment/BigM7057Flamethrower.png
+      560: Resources/HumanEquipment/BigM7057FlamethrowerFuelTank.png
       968: Resources/HumanEquipment/BigM247Machinegun.png
       976: Resources/HumanEquipment/BigH165OrbitalStrike.png
       568: Resources/HumanEquipment/BigFragGrenade.png
-#      576: Resources/HumanEquipment/BigFlashbangGrenade.png
-#      584: Resources/HumanEquipment/BigMachete.png
+      576: Resources/HumanEquipment/BigFlashbangGrenade.png
+      584: Resources/HumanEquipment/BigMachete.png
       592: Resources/HumanEquipment/BigHealthPack.png
-#      600: Resources/HumanEquipment/BigBioFoamCanister.png
+      600: Resources/HumanEquipment/BigBioFoamCanister.png
 ######################
       608: Resources/CovenantEquipment/BigPlasmaRifle_noammo.png
       616: Resources/CovenantEquipment/BigPlasmaRifle_ammo.png
@@ -2683,6 +3006,13 @@ extraSprites:
       1136: Resources/CovenantEquipment/BigSkewer_noammo.png
       1144: Resources/CovenantEquipment/BigSkewer_ammo.png
       1152: Resources/CovenantEquipment/BigSkewerSpike.png
+      1160: Resources/HumanEquipment/BigM73_noammo.png
+      1168: Resources/HumanEquipment/BigM73_ammo.png
+      1176: Resources/HumanEquipment/BigM73Drum.png
+      1184: Resources/HumanEquipment/BigBulldog_noammo.png
+      1192: Resources/HumanEquipment/BigBulldog_ammo.png
+      1200: Resources/HumanEquipment/BigBulldogDrum.png
+      1208: Resources/HumanEquipment/BigBulldogLLDrum.png
 
       1400: Resources/Vehicles/BigM41Vulcan.png
 
@@ -2729,16 +3059,16 @@ extraSprites:
       520: Resources/HumanEquipment/FloorM319GrenadeLauncher.png
       528: Resources/HumanEquipment/Floor40mmGrenade.png
       536: Resources/HumanEquipment/FloorM6SpartanLaser.png
-#      544: Resources/HumanEquipment/FloorM6SpartanLaserBattery.png
-#      552: Resources/HumanEquipment/FloorM7057Flamethrower.png
-#      560: Resources/HumanEquipment/FloorM7057FlamethrowerFuelTank.png
+      544: Resources/HumanEquipment/Floor40mmStunGrenade.png
+      552: Resources/HumanEquipment/FloorM7057Flamethrower.png
+      560: Resources/HumanEquipment/FloorM7057FlamethrowerFuelTank.png
       968: Resources/HumanEquipment/FloorM247Machinegun.png
       976: Resources/HumanEquipment/FloorH165OrbitalStrike.png
       568: Resources/HumanEquipment/FloorFragGrenade.png
-#      576: Resources/HumanEquipment/FloorFlashbangGrenade.png
-#      584: Resources/HumanEquipment/FloorMachete.png
+      576: Resources/HumanEquipment/FloorFlashbangGrenade.png
+      584: Resources/HumanEquipment/FloorMachete.png
       592: Resources/HumanEquipment/FloorHealthPack.png
-#      600: Resources/HumanEquipment/FloorBioFoamCanister.png 
+      600: Resources/HumanEquipment/FloorBioFoamCanister.png 
 
 
 ######################
@@ -2810,6 +3140,13 @@ extraSprites:
       1136: Resources/CovenantEquipment/FloorSkewer_noammo.png
       1144: Resources/CovenantEquipment/FloorSkewer_ammo.png
       1152: Resources/CovenantEquipment/FloorSkewerSpike.png
+      1160: Resources/HumanEquipment/FloorM73_noammo.png
+      1168: Resources/HumanEquipment/FloorM73_ammo.png
+      1176: Resources/HumanEquipment/FloorM73Drum.png
+      1184: Resources/HumanEquipment/FloorBulldog_noammo.png
+      1192: Resources/HumanEquipment/FloorBulldog_ammo.png
+      1200: Resources/HumanEquipment/FloorBulldogDrum.png
+      1208: Resources/HumanEquipment/FloorBulldogLLDrum.png
 
 #     1400: Resources/Vehicles/BigM41Vulcan.png
       1401: Resources/Vehicles/FloorChaingunWarthogWreck0.png
@@ -2858,14 +3195,14 @@ extraSprites:
       520: Resources/HumanEquipment/HandM319GrenadeLauncher.png
 #      528: Resources/HumanEquipment/Hand40mmGrenade.png
       536: Resources/HumanEquipment/HandM6SpartanLaser.png
-#      544: Resources/HumanEquipment/HandM6SpartanLaserBattery.png
-#      552: Resources/HumanEquipment/HandM7057Flamethrower.png
+#      544: Resources/HumanEquipment/Hand40mmStunGrenade.png
+      552: Resources/HumanEquipment/HandM7057Flamethrower.png
 #      560: Resources/HumanEquipment/HandM7057FlamethrowerFuelTank.png
       568: Resources/HumanEquipment/HandFragGrenade.png
-#      576: Resources/HumanEquipment/HandFlashbangGrenade.png
-#      584: Resources/HumanEquipment/HandMachete.png
+      576: Resources/HumanEquipment/HandFlashbangGrenade.png
+      584: Resources/HumanEquipment/HandMachete.png
       592: Resources/HumanEquipment/HandHealthPack.png
-#      600: Resources/HumanEquipment/HandBioFoamCanister.png
+      600: Resources/HumanEquipment/HandBioFoamCanister.png
       968: Resources/HumanEquipment/HandM247Machinegun.png
       976: Resources/HumanEquipment/HandH165OrbitalStrike.png
 
@@ -2934,6 +3271,13 @@ extraSprites:
       1136: Resources/CovenantEquipment/HandSkewer_noammo.png
       1144: Resources/CovenantEquipment/HandSkewer_ammo.png
       #1152: Resources/CovenantEquipment/HandSkewerSpike.png
+      1160: Resources/HumanEquipment/HandM73_noammo.png
+      1168: Resources/HumanEquipment/HandM73_ammo.png
+#      1176: Resources/HumanEquipment/HandM73Drum.png
+      1184: Resources/HumanEquipment/HandBulldog_noammo.png
+      1192: Resources/HumanEquipment/HandBulldog_ammo.png
+#      1200: Resources/HumanEquipment/HandBulldogDrum.png
+#      1208: Resources/HumanEquipment/HandBulldogLLDrum.png
 
   - type: SMOKE.PCK
     height: 40
