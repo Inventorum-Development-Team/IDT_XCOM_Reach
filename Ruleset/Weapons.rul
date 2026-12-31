@@ -1557,6 +1557,7 @@ items:
     floorSprite: 768
     hitSound: [657, 658, 659, 660, 661]
     hitAnimation: 26
+    explosionSpeed: 30
     bulletSprite: 26
     bulletSpeed: 20
     power: 26
@@ -2260,8 +2261,8 @@ items:
     #costBuy: 1      #--DEBUG--
     costSell: 4200
     weight: 4
-    bigSprite: 896
-    floorSprite: 896
+    bigSprite: 912
+    floorSprite: 912
     power: 125
     fuseType: -2
     blastRadius: 2

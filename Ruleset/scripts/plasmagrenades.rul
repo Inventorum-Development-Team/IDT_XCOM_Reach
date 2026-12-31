@@ -165,6 +165,15 @@ armors:
   - type: STR_SANGHEILI_ZEALOT_ARMOR #ignoreDuplicate
     builtInWeapons:
       - STR_PLASMA_GRENADE_INV
+  - type: STR_SANGHEILI_STEALTH_ARMOR #ignoreDuplicate
+    builtInWeapons:
+      - STR_PLASMA_GRENADE_INV
+  - type: STR_SANGHEILI_SHIPMASTER_ARMOR #ignoreDuplicate
+    builtInWeapons:
+      - STR_PLASMA_GRENADE_INV
+  - type: STR_SANGHEILI_FLEETMASTER_ARMOR #ignoreDuplicate
+    builtInWeapons:
+      - STR_PLASMA_GRENADE_INV
   - type: STR_KIG_YAR_MINOR_ARMOR #ignoreDuplicate
     builtInWeapons:
       - STR_PLASMA_GRENADE_INV
@@ -190,6 +199,51 @@ armors:
     builtInWeapons:
       - STR_PLASMA_GRENADE_INV
   - type: CIVF_ARMOR #ignoreDuplicate
+    builtInWeapons:
+      - STR_PLASMA_GRENADE_INV
+  - type: STR_MGALEKGOLO_ARMOR #ignoreDuplicate
+    builtInWeapons:
+      - STR_PLASMA_GRENADE_INV
+  - type: STR_YANMEE_HIVEGUARD_ARMOR #ignoreDuplicate
+    builtInWeapons:
+      - STR_PLASMA_GRENADE_INV
+  - type: STR_YANMEE_CAPTAIN_ARMOR #ignoreDuplicate
+    builtInWeapons:
+      - STR_PLASMA_GRENADE_INV
+  - type: STR_YANMEE_ULTRA_ARMOR #ignoreDuplicate
+    builtInWeapons:
+      - STR_PLASMA_GRENADE_INV
+  - type: STR_YANMEE_MAJOR_ARMOR #ignoreDuplicate
+    builtInWeapons:
+      - STR_PLASMA_GRENADE_INV
+  - type: STR_YANMEE_MINOR_ARMOR #ignoreDuplicate
+    builtInWeapons:
+      - STR_PLASMA_GRENADE_INV
+  - type: STR_YANMEE_PUPA_ARMOR #ignoreDuplicate
+    builtInWeapons:
+      - STR_PLASMA_GRENADE_INV
+  - type: STR_HURAGOK_ARMOR #ignoreDuplicate
+    builtInWeapons:
+      - STR_PLASMA_GRENADE_INV
+  - type: STR_JIRALHANAE_MINOR_ARMOR #ignoreDuplicate
+    builtInWeapons:
+      - STR_PLASMA_GRENADE_INV
+  - type: STR_JIRALHANAE_MAJOR_ARMOR #ignoreDuplicate
+    builtInWeapons:
+      - STR_PLASMA_GRENADE_INV
+  - type: STR_JIRALHANAE_ULTRA_ARMOR #ignoreDuplicate
+    builtInWeapons:
+      - STR_PLASMA_GRENADE_INV
+  - type: STR_JIRALHANAE_STALKER_ARMOR #ignoreDuplicate
+    builtInWeapons:
+      - STR_PLASMA_GRENADE_INV
+  - type: STR_JIRALHANAE_CAPTAIN_MINOR_ARMOR #ignoreDuplicate
+    builtInWeapons:
+      - STR_PLASMA_GRENADE_INV
+  - type: STR_JIRALHANAE_CAPTAIN_MAJOR_ARMOR #ignoreDuplicate
+    builtInWeapons:
+      - STR_PLASMA_GRENADE_INV
+  - type: STR_JIRALHANAE_CAPTAIN_ULTRA_ARMOR #ignoreDuplicate
     builtInWeapons:
       - STR_PLASMA_GRENADE_INV
 

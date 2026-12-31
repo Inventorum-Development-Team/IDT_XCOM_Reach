@@ -316,8 +316,8 @@ en-US:
   
   STR_TYPE_25_PLASMA_PISTOL: Type-25 Pistol
   STR_PLASMA_PISTOL_CELL: Type-25 Pistol Battery
-  STR_PLASMA_RIFLE_ELITE: Type-25 Plasma Rifle/Elite-pattern
-  STR_PLASMA_RIFLE_BRUTE: Type-25 Plasma Rifle/Brute-pattern
+  STR_PLASMA_RIFLE_ELITE: Type-25 Plasma Rifle/Elite
+  STR_PLASMA_RIFLE_BRUTE: Type-25 Plasma Rifle/Brute
   STR_PLASMA_RIFLE_BRUTE_CELL: Type-25 Rifle Battery/Brute
   STR_PLASMA_RIFLE_CELL: Type-25 Rifle Battery/Elite
   STR_PLASMA_REPEATER: Type-51 Plasma Repeater
