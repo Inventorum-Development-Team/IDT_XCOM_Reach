@@ -1,4 +1,4 @@
-30-December-2026: v2.0
+31-December-2026: v2.0
 Changes made:
 * Added custom desaturated palettes, by efrenespartano
 * Added new Geoscape background, by efrenespartano
@@ -24,6 +24,7 @@ Changes made:
 * Smoother Covenant ship interior, by efrenespartano
 * Slightly buffed UNSC unit Reaction stats and armor values (+5 to each armor side)
 * Slightly nerfed Covenant weapon accuracy values
+* Medikits are now self consumables
 
 2-November-2026: v1.4
 Changes made:

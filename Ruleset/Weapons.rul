@@ -108,6 +108,13 @@ items:
     energyRecovery: 10
     tuUse: 10
     flatRate: true
+    isConsumable: true
+    medikitTargetSelf: true
+    medikitType: 1 #change how medikit works, `0` default with UI, `1` fast heal, `2` fast stimulant, `3` fast pain killer.
+    costUse:
+      time: 10
+    attraction: 6
+    experienceTrainingMode: 19
 
   - type: STR_MA5B
     categories: [STR_WEAPONS, STR_FIREARMS, STR_ASSAULT_RIFLES, STR_UNSC_EQUIPMENT, STR_UNSC_MARINE_EQUIPMENT]
